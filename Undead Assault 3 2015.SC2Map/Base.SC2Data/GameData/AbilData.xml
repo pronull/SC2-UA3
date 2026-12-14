@@ -188,6 +188,7 @@
         <PointsPerLevel value="1"/>
         <TechAliasArray value="Learn Abilities MOS Alias"/>
     </CAbilLearn>
+
     <CAbilEffectTarget id="ATRocket">
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
         <Effect index="0" value="ATFire1"/>
@@ -564,7 +565,7 @@
             <Cooldown Link="ChooseHero" Location="Player" TimeUse="1"/>
         </Cost>
         <ProducedUnitArray value="CombatEngineer"/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="12BCombatEngineer" Requirements="RankWO21SGNR"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="12BCombatEngineer"/>
     </CAbilEffectInstant>
     <CAbilEffectInstant id="ChooseCyborg">
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
@@ -581,7 +582,7 @@
             <Cooldown Link="ChooseHero" Location="Player" TimeUse="5"/>
         </Cost>
         <ProducedUnitArray value="Cyborg"/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="18OCyborg" Requirements="RankWO21SGCPTNR"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="18OCyborg"/>
     </CAbilEffectInstant>
     <CAbilEffectInstant id="ChooseFireSupportSpecialist">
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
@@ -600,7 +601,7 @@
         </Cost>
         <AINotifyEffect value="ChoosePL"/>
         <ProducedUnitArray value="FireSupportSpecialist"/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="13FFireSupportSpecialist" Requirements="RankCPTSGMNR"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="13FFireSupportSpecialist"/>
     </CAbilEffectInstant>
     <CAbilEffectInstant id="ChooseGhost">
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
@@ -617,7 +618,7 @@
             <Cooldown Link="ChooseHero" Location="Player" TimeUse="1"/>
         </Cost>
         <ProducedUnitArray value="GhostHero"/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="18GGhost" Requirements="RankWO3NR"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="18GGhost"/>
     </CAbilEffectInstant>
     <CAbilEffectInstant id="ChooseJavelinGunner">
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
@@ -634,7 +635,7 @@
             <Cooldown Link="ChooseHero" Location="Player" TimeUse="1"/>
         </Cost>
         <ProducedUnitArray value="JavelinGunner2"/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="11BJavelinGunner" Requirements="RankMSGNR"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="11BJavelinGunner"/>
     </CAbilEffectInstant>
     <CAbilEffectInstant id="ChoosePlatoonLeader">
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
@@ -653,7 +654,7 @@
         </Cost>
         <AINotifyEffect value="ChoosePL"/>
         <ProducedUnitArray value="PlatoonLeader"/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="11APlatoonLeader" Requirements="Rank1LTNR"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="11APlatoonLeader"/>
     </CAbilEffectInstant>
     <CAbilEffectTarget id="Claymore">
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
@@ -2515,7 +2516,7 @@
             <Cooldown Link="ChooseHero" Location="Player" TimeUse="1"/>
         </Cost>
         <ProducedUnitArray value="Rifleman"/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="11BSquadDesignatedMarksman" Requirements="RankSFCEnNR"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="11BSquadDesignatedMarksman"/>
     </CAbilEffectInstant>
     <CAbilEffectTarget id="FieldCameraSDM">
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
@@ -2568,7 +2569,7 @@
             <Cooldown Link="ChooseHero" Location="Player" TimeUse="1"/>
         </Cost>
         <ProducedUnitArray value="Rifleman"/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="74DFlamethrower" Requirements="RankCPLNR"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="74DFlamethrower"/>
     </CAbilEffectInstant>
     <CAbilBehavior id="Camouflage">
         <AbilSetId value="Clok"/>
@@ -2617,7 +2618,7 @@
             <Cooldown Link="ChooseHero" Location="Player" TimeUse="1"/>
         </Cost>
         <ProducedUnitArray value="Rifleman"/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="Rifleman2" Requirements="RankSSGNR"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="Rifleman2"/>
     </CAbilEffectInstant>
     <CAbilLearn id="LearnAbilitiesSDM" parent="LearnAbilitiesMOS">
         <Name value="Abil/Name/LearnAbilitiesSDM"/>
@@ -3135,7 +3136,7 @@
             <Cooldown Link="ChooseHero" Location="Player" TimeUse="1"/>
         </Cost>
         <ProducedUnitArray value="AutomaticRifleman"/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="AutomaticRifleman" Requirements="RankPFCNR"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="AutomaticRifleman"/>
     </CAbilEffectInstant>
     <CAbilLearn id="LearnAbilitiesSFAAT" parent="LearnAbilitiesMOS">
         <Name value="Abil/Name/LearnAbilitiesSFAAT"/>
@@ -3168,7 +3169,7 @@
         </Cost>
         <Marker Link="Abil/ChooseRifleman"/>
         <ProducedUnitArray value="SFAAT"/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="11BSFAAT" Requirements="RankSGTNR"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="11BSFAAT"/>
     </CAbilEffectInstant>
     <CAbilEffectTarget id="MGLItem">
         <Effect index="0" value="MGL1LaunchMissile"/>
