@@ -3,186 +3,26 @@
     <CAbilLearn default="1" id="LearnAbilitiesMOS">
         <Name value="Abil/Name/LearnAbilitiesMOS"/>
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
-        <InfoArray index="Learn1">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn2">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn3">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn4">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn5">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn6">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn7">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn8">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn9">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn10">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn11">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn12">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn13">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn14">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn15">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn16">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn17">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn18">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn19">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
-        <InfoArray index="Learn20">
-            <Charge>
-                <CountMax value="1"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <Link value="Abil/LearnAbilitiesMOS"/>
-                <Location value="Unit"/>
-            </Charge>
-        </InfoArray>
+        <InfoArray index="Learn1"/>
+        <InfoArray index="Learn2"/>
+        <InfoArray index="Learn3"/>
+        <InfoArray index="Learn4"/>
+        <InfoArray index="Learn5"/>
+        <InfoArray index="Learn6"/>
+        <InfoArray index="Learn7"/>
+        <InfoArray index="Learn8"/>
+        <InfoArray index="Learn9"/>
+        <InfoArray index="Learn10"/>
+        <InfoArray index="Learn11"/>
+        <InfoArray index="Learn12"/>
+        <InfoArray index="Learn13"/>
+        <InfoArray index="Learn14"/>
+        <InfoArray index="Learn15"/>
+        <InfoArray index="Learn16"/>
+        <InfoArray index="Learn17"/>
+        <InfoArray index="Learn18"/>
+        <InfoArray index="Learn19"/>
+        <InfoArray index="Learn20"/>
         <Flags index="HideOnMaxLevel" value="1"/>
         <Flags index="Transient" value="1"/>
         <PointsPerLevel value="1"/>

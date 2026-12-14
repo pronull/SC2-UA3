@@ -27817,8 +27817,9 @@ bool gt_LearnChargeRefund_Func (bool testConds, bool runActions) {
 
 //--------------------------------------------------------------------------------------------------
 void gt_LearnChargeRefund_Init () {
-    gt_LearnChargeRefund = TriggerCreate("gt_LearnChargeRefund_Func");
-    TriggerAddEventUnitLearnProgress(gt_LearnChargeRefund, null, c_unitProgressStageComplete);
+    // Disabled: MOS learn abilities now use standard CAbilLearn points (PointsPerLevel) without shared manual charges.
+    // The previous refund workaround could block learning when no charge was available.
+    return;
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -37274,7 +37275,7 @@ void InitTriggers () {
     gt_HelicopterAI_Init();
     gt_ArmyModifier_Init();
     gt_RocketWarning_Init();
-    gt_LearnChargeRefund_Init();
+    // gt_LearnChargeRefund_Init(); // disabled: standard learn-point flow
     gt_Disarm_Init();
     gt_CycloneMissileWarning_Init();
     gt_SpawnedUnitVision_Init();
