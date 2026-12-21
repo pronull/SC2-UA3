@@ -1,0 +1,315 @@
+# UAC -p buff <行为ID> 名称 → 效果对照
+
+数据来源：
+
+- 行为定义：StarCraft II 战网缓存中的 UAC 扩展包 293f8c2b...s2ma（2026-12-20）内的 Base.SC2Data\GameData\*.xml，共核对到 254 / 282 个行为定义；另有 20 个来自旧版依赖包，8 个在当前缓存中找不到定义。
+- 中文名称/说明：上述扩展包及 UAC 地图包内的 zhCN.SC2Data\LocalizedData\GameStrings.txt。101 个行为有官方中文 Tooltip。
+- 没有官方 Tooltip 的条目，其效果是根据对应 CBehaviorBuff XML 的字段直接翻译出来的（持续时间、属性修改、状态标记、周期性效果等），不是猜测。
+- 少数 XML 中没有数值、只有隐藏/分类标记的条目，标为“无直接数值/状态修改”，它们通常是由脚本或技能逻辑消费的标记。
+
+## 一、有官方中文说明的行为（101 个）
+
+- **AnabolicPerformanceEnhancement**（合成代谢增强剂） — 攻击速度 +30%，移动速度 +0.15。剩余时间：〔动态值〕秒 ｜ XML: 定性:增益；持续30秒；属性修改:移速加成+0.1484，攻速倍率×1.3
+- **ArmamentEnergyLinking**（能源链路） — 能源链路已建立，正在与友军输送能量。损耗按当前能源管理等级与SEP效果结算。可在原技能格按X断开链路。
+- **ArmamentReconfiguring**（改造施工中） — 正在改造红色加工槽中的装备。额外减速〔动态值〕%，回蓝-1.5/s；剩余时间：〔动态值〕秒
+- **ArmamentReconfiguringFieldRig**（改造施工中：轻量化复合稳定器） — 正在改造红色加工槽中的装备，轻量化复合稳定器减轻了施工负载。额外减速〔动态值〕%，回蓝-1.5/s；剩余时间：〔动态值〕秒
+- **ArmamentWorkStabilizer**（加工台稳定器已启用） — 加工槽内存有物品，稳定器正在锁定负载。移速-〔动态值〕%；取出槽内物品后自动解除。 ｜ XML: 定性:减益；最大1层；属性修改:移速倍率×0.6
+- **ArmamentWorkStabilizerFieldRig**（加工台稳定器已启用） — 加工槽内存有物品，轻量化复合稳定器正在锁定负载。移速-〔动态值〕%；取出槽内物品后自动解除。
+- **AutomaticMode**（全自动射击模式） — 将步枪切为全自动模式倾泻爆发火力。爆发效果：攻击速度变为 2倍；持续时间：10秒 ｜ XML: 持续10秒；属性修改:攻速倍率×2
+- **BurstFireRA**（连射模式） — 此单位已开启连射攻击模式 ｜ XML: 属性修改:禁用武器:RABattleRifle，关联武器:RABattleRifleBurst
+- **CSSurgeConverter**（冲刺调控器） — 推进系统正在超额输出；冲刺提供的移动速度加成提高50%；能量恢复速度降低0.5；气条低于80%时该效果中断
+- **CYStoneWallSpellReducerFused**（粒子护盾高能电涌） — 粒子护盾过载触发总线熔断，所有能源供给与恢复已暂时中止。重启剩余：〔动态值〕秒 ｜ XML: 定性:减益；持续10秒；属性修改:能量回复-10000/秒
+- **CausticGoo**（腐蚀性黏性物质） — 你全身沾满了黏性物质！降低30%攻击速度、装弹速度和15%移动速度，并且被攻击时受到20%额外伤害！
+- **ClassIIIHemmorrhaging**（第三级出血） — 中等伤病；失去30-40%的血量。中度失去移动速度、攻击速度和攻击伤害，并会持续失去生命值。剩余时间: 〔动态值〕s
+- **CognitiveEnhancement**（认知增强剂） — 攻伤 +30%，攻速 +30%，射程 +4。剩余时间：〔动态值〕秒 ｜ XML: 定性:增益；持续30秒；属性修改:攻速倍率×1.3，武器射程+4，造成近战伤害+30%，造成远程伤害+30%
+- **CollectingSample**（正在采集样本） — 该单位正在搜集样本 ｜ XML: 持续20秒；属性修改:效果:禁用技能，效果:允许移动
+- **CrystalHeatMem**（激光晶体热记忆效应） — 激光晶体在未完全冷却到标准值前再次进行过载会增加晶体的热记忆效应；简单来说，也就是晶体会出现暂时性的性能损伤；热记忆效应越严重，更多的输入能量被转化成热量，在降低发射率的同时产生更多的热量；当前热记忆效应强度：〔动态值〕/120 hm.rel
+- **CrystalOverdriveFullCooldown**（激光晶体过载未完全冷却） — 激光晶体仍未冷却到预期的温度，在完全冷却之前如果再次进行过载，则会加重晶体热记忆效应；距离完全冷却剩余：〔动态值〕s
+- **DebilitatingInfection**（衰弱性感染） — 重大伤病；感染已经失去控制，正在你体内疯狂扩散并破坏你的身体。造成2.6/s的持续伤害，降低20%伤害输出并失去20%攻击速度和移动速度。如果没来得及治愈将会导致你猝死！即将变异: 〔动态值〕s
+- **DefensiveMatrixInjection**（DCM-UHD-RLPS轻型护盾） — 护盾射流：提供 2500 临时护盾，射击伤害 〔动态值〕%。剩余时间：〔动态值〕秒 ｜ XML: 定性:增益；持续12秒；属性修改:造成远程伤害-25%，最大护盾+2500
+- **DefensiveMatrixInjection2**（DCM-UHD-PPS个人护盾） — PPS 护盾：200 护盾（回充 1/秒），护盾击破即结束。剩余时间：〔动态值〕秒 ｜ XML: 定性:增益；持续300秒；属性修改:最大护盾+200，护盾回复+1/秒
+- **DehakaHealBig** — 恢复生命，并且无敌 ｜ XML: 属性修改:状态:无敌，生命回复+750/秒
+- **Disoriented**（Disoriented） — Movement speed & sight temporarily reduced ｜ XML: 定性:减益；持续5秒；属性修改:最大视野=5，加速度倍率×0.1，武器射程-5；其他:会延长持续时间
+- **EMModifier3085**（能量管理 - 平衡） — 高级能量管理单元正处于平衡模式，各相输出平衡能量；增加0.4efts回充速度，增加10%冷却效率
+- **EMModifierGT85**（能量管理 - 扩展） — 高级能量管理单元正处于扩展模式，由于能量较为充沛；能量回充调整：-0.4efts；冷却速率调整：1.25X
+- **EMModifierLT30**（能量管理 - 恢复） — 高级能量管理单元正处于恢复模式，由于能量较低；能量回充调整：2efts；冷却速率调整：〔动态值〕X
+- **ESystemReboot**（电气系统重新启动） — 由于电容器缺乏足够的能量来抵抗电涌造成的冲击；所有能源供给和恢复已被中止；电气系统重启剩余：〔动态值〕s
+- **Encumbered**（超重） — 你携带了太多弹夹导致超重。使用退弹夹来恢复正常移动速度。 ｜ XML: 定性:减益；其他:刷新叠层
+- **Encumbered2**（超重） — You have too much fuel readied and are encumbered. Drop fuel to return to normal.
+- **EnergyCellBoost**（能量电池炮台加速效果） — 将电池丢入炮台会触发该效果，但不建议这样做（电池是宝贵物资）；增加100%攻击伤害、25%攻击速度；每节电池维持40秒，无法堆叠效果，但可增加持续时间。剩余时间: 〔动态值〕s
+- **EnergyLeak**（能量泄漏） — 中度损伤；能量快速流失。剩余时间: 〔动态值〕s ｜ XML: 定性:减益；持续108秒；属性修改:生命护甲倍率×0，能量回复-7/秒；其他:会延长持续时间
+- **Flashlight**（手电筒） — 为夜间行动特制的手电筒，装载的特殊透镜能显现隐形单位。 ｜ XML: 无直接数值/状态修改（纯标记或逻辑载体） 〔说明取自 Button/Tooltip〕
+- **FlashlightReveal**（手电筒反隐） — 该单位可以看见隐形单位 ｜ XML: 属性修改:侦测范围=19，侦测目标=-;Missile
+- **FracturedArm**（手部骨折） — 中等伤病；战斗能力大幅下降。剩余时间: 〔动态值〕s ｜ XML: 定性:减益；持续135秒；属性修改:攻速倍率×0.7，武器射程-4，造成近战伤害-40%，造成远程伤害-40%，生命回复-0.25/秒；其他:会延长持续时间
+- **FracturedLeg**（脚部骨折） — 中等伤病；机动能力大幅下降。剩余时间: 〔动态值〕s ｜ XML: 定性:减益；持续135秒；属性修改:移速倍率×0.9，禁用技能:Jump,Sprint,Jump2；其他:会延长持续时间
+- **FrostBite**（冻伤） — 冻伤；寒冷造成皮肤或其他身体组织的局部损伤。降低2%移动速度，并造成0.75/s持续伤害。
+- **GeneratorPowering**（Generator Powering） — 正在使用动力装甲为发电机充能 ｜ XML: 每0.5秒触发效果:GeneratorPoweringSet
+- **HK42**（HK42） — 一把轻巧、精准的突击步枪。增加12%攻击速度、6伤害和0.05移动速度。 ｜ XML: 属性修改:移速加成+0.0507，攻速倍率×1.12，造成远程伤害固定值=6；开始时触发效果:UnequipRifleBasicSet；结束时触发效果:EquipRifleBasicSet
+- **Immunity**（免疫技能伤害） — 该单位免疫技能伤害，且不会受到负面效果 ｜ XML: 受击/伤害响应:伤害归零/免伤
+- **ImprovedAnabolicPerformanceEnhancement**（强化型合成代谢增强剂） — 攻击速度 +40%，移动速度 +0.2。剩余时间：〔动态值〕秒 ｜ XML: 定性:增益；持续35秒；属性修改:移速加成+0.1992，攻速倍率×1.4
+- **ImprovedCognitiveEnhancement**（强化型认知增强剂） — 攻伤 +45%，攻速 +35%，射程 +6。剩余时间：〔动态值〕秒 ｜ XML: 定性:增益；持续35秒；属性修改:攻速倍率×1.35，武器射程+6，造成近战伤害+45%，造成远程伤害+45%
+- **ImprovedPainKiller**（强化型止痛剂） — 生命上限 +170，移速 +0.15，移速下限不低于 2.9。剩余时间：〔动态值〕秒 ｜ XML: 定性:增益；持续35秒；属性修改:移速下限=2.8984，移速加成+0.1484，最大生命+170
+- **Jammed**（卡膛） — 武器卡膛了！ 立即解除卡膛（热键ZA） ｜ XML: 定性:减益；属性修改:状态:无法攻击
+- **JumpInjury**（摔伤） — 剩余时间: 〔动态值〕s ｜ XML: 定性:减益；持续30秒；属性修改:移速倍率×0.75
+- **KevlarBodyArmor**（Kevlar防护服） — 一件设计来保护穿戴者防止被丧尸攻击或噬咬的全身护甲。增加5装甲和50护盾。 ｜ XML: 属性修改:生命护甲+5，侦测角度=0，雷达角度=0，最大护盾+50，护盾回复+1/秒 〔说明取自 Button/Tooltip〕
+- **LNInvulnerability**（LN 无敌状态） — 该单位暂时无敌 ｜ XML: 定性:增益；持续105秒；属性修改:状态:无敌
+- **LaserDesignator**（激光指示器） — 被激光指示器锁定：暴露方位，护甲与护盾护甲各 -5。 ｜ XML: 持续45秒；属性修改:生命护甲-5，护盾护甲-5，效果:共享视野，状态:地图Boss属性
+- **LightFilter**（滤光镜） — 滤光镜激活：可侦测周围 15 格隐形单位。 ｜ XML: 属性修改:侦测范围=15，侦测目标=-;Missile
+- **M41SAW**（M41 SAW） — M41班用自动武器(SAW)是种优秀的班用自动武器的标准配备。它与同型机枪有同样的制止力和构造，然而是用比普通金属与塑胶的复合材料更轻、更坚固的一种阿卡迪恩合金制成，因此让这把武器有更轻的重量和更高的射击速率。增加10%攻击速度和0.08移动速度并强化点射速率。
+- **MERCReloadingGrenadeLauncher**（榴弹发射器装填中） — 正在装填榴弹发射器，期间无法攻击。 ｜ XML: 持续3秒；属性修改:状态:无法攻击，禁用技能:ReloadHero,MERCReloadGrenadeLauncher，禁用行为:MERCReloadingRailgun；每2秒触发效果:MERCReloadGLMid；开始时触发效果:MERCReloadGLRB；到期时触发效果:MERCReloadGLEndSet；其他:周期次数=1
+- **MERCReloadingRailgun**（轨道炮装填中） — 正在装填 EM-25R 轨道炮，期间无法攻击。 ｜ XML: 持续4秒；属性修改:状态:无法攻击，禁用技能:ReloadHero,MERCReloadRailgun，禁用行为:MERCReloadingGrenadeLauncher；每2秒触发效果:MERCReloadRGMid；开始时触发效果:MERCReloadRGRB；到期时触发效果:MERCReloadRGEndSet；其他:周期次数=1
+- **MERCSteadyAim**（稳定瞄准） — 稳定瞄准：100% 暴击 射程 +4；移速 -〔动态值〕% 剩余 〔动态值〕 秒 ｜ XML: 持续6秒；属性修改:武器射程+4，移速倍率×0.8
+- **MOPEnergyCellOnHero**（能量电池（乘员）） — 能量电池生效中，持续为驾驶员供能。 ｜ XML: 无直接数值/状态修改（纯标记或逻辑载体）
+- **MOPHydrogenCellOnHero**（氢电池（乘员）） — 氢燃料电池生效中，快速为驾驶员充能。 ｜ XML: 无直接数值/状态修改（纯标记或逻辑载体）
+- **MalignantInfection**（恶性感染） — 中等伤病；某种感染正显著地增长并开始恶化。造成2/s的持续伤害，降低5%伤害输出并失去5%攻击速度和移动速度。恶化时间: 〔动态值〕s
+- **Marksmanship4C**（4级射击技术） — 增加16点敏捷，4点武器射程；并且普通攻击有12.5%几率造成5倍暴击效果 ｜ XML: 永久；属性修改:武器射程+4，属性Dexterity+16
+- **MaterialDestructionField**（已展开反有机方程） — 反有机方程已投射至现实空间。母舰灵能核心正在持续维持一个大范围的虚空方程场——该方程通过扰动有机分子的化学键结构，使范围内所有未受护盾保护的生物组织在微观层面持续崩解。方程场的维持需要极高的灵能输出，核心过载产生的热反馈正在侵蚀舰体装甲。
+- **MinorLacerations**（轻微撕裂伤） — 微小伤病；少量流血，稍微妨碍移动速度、攻击速度和攻击伤害。剩余时间: 〔动态值〕s ｜ XML: 定性:减益；持续31.5秒；属性修改:移速倍率×0.95，攻速倍率×0.95，生命回复-1/秒；其他:会延长持续时间
+- **MobileSensorMSNewMotionRadar**（便携式动态传感器） — 以自身为中心，获得40范围的敌对动态显示；[高信号分辨率] 显示30范围内的T1和PMC ｜ XML: 永久；每0.1秒触发效果:MobileSensorMSNewMotionRadarSearch；其他:建造中禁用
+- **Mutation**（变异） — 该单位因感染指数过高而发生了变异 ｜ XML: 最大2层；属性修改:移速倍率×1.3，攻速倍率×1.5，经验倍率×2，造成近战伤害+4%，造成远程伤害+4%，最大生命+15%，生命回复+1/秒，能量回复+1/秒，DeathResponse()；受击/伤害响应:无参数伤害响应
+- **MutatorBarrier**（减伤屏障） — 该单位现在拥有70%的伤害减免 ｜ XML: 定性:增益；持续3秒；受击/伤害响应:所受伤害×0.3
+- **MutatorBloodFrenzy**（嗜血） — 该单位因生命值不高于30%而进入狂暴。攻击速度提升50%，移动速度提升30%。生命值恢复至30%以上或因子关闭时，强化消失。
+- **MutatorMultiNegation**（多重否定护盾） — 该单位正受到多重否定保护，受到的伤害降低80%。受到3名不同玩家的有效伤害后解除，并转为绿色图标；同一玩家及其所属单位只计1人，公共NPC不计入。
+- **MutatorMultiNegationBroken**（多重否定：保护已解除） — 该单位的多重否定保护已解除，不再获得本因子的伤害减免。本次因子启用期间不会重新获得保护。 ｜ XML: 最大1层
+- **MutatorNightStalker**（夜行者） — 攻击速度提升15%，移动速度提升20%。05:00、日夜交替停止或因子关闭时，强化消失。 ｜ XML: 定性:增益；最大1层；属性修改:移速倍率×1.2，攻速倍率×1.15
+- **MutatorShadowStormPhase**（暗影相位转移） — 被暗影风暴卷入异相位：暂时无敌且不可选中，可自由穿行但无法攻击、施法与回复，冷却停转。 ｜ XML: 定性:减益；最大1层；持续25秒；属性修改:移速倍率×0.8，状态:无敌，状态:无碰撞体积，状态:停止生命回复，状态:停止护盾回复，状态:停止能量回复，状态:不可被选取，状态:抗性，冷却速率×0，禁用绝大部分技能指令(共35类，只保留 CAbilMove)
+- **NapalmBurn5**（等离子辐射） — 正受到等离子护盾过载的持续辐射伤害。当前层数：〔动态值〕 ｜ XML: 定性:减益；最大15层；每施法者最多10层；持续5秒；每0.3秒触发效果:NapalmDoT5
+- **NecroticVenom**（坏疽性剧毒） — 剧毒；坏疽性剧毒造成感染部位活细胞坏死，引起多重全身性反应，持续大幅失去生命值。剩余时间: 〔动态值〕s
+- **NegativePolarity**（负电荷堆积） — [-] 大量负电荷堆积在单位表层，这或许是因为高能电磁力场的投射造成的，在1.5米内（3距离）若存在正电荷堆积，将会发生电性中和。
+- **NeurotoxicVenom**（神经性剧毒） — 剧毒；神经性剧毒导致人体神经系统受到严重干扰，大幅降低移动速度和攻击速度。剩余时间: 〔动态值〕s
+- **NewPlayerModifier**（新兵保护） — 由于你的XP较低，得到额外的新兵保护，增加0.004移动速度和12点生命值。增益强度与经验总量成反比。固定增益：减少10%受到的伤害。
+- **Overheated**（武器已过热） — 枪管过热停火！需等待 〔动态值〕 秒冷却。 ｜ XML: 定性:减益；永久；持续15秒；属性修改:状态:无法攻击
+- **PainKiller**（止痛剂） — 生命上限 +100，移速 +0.1，移速下限不低于 2.7。剩余时间：〔动态值〕秒 ｜ XML: 定性:增益；持续30秒；属性修改:移速下限=2.6992，移速加成+0.1015，最大生命+100
+- **ParasiticInfection**（寄生虫感染） — 重大伤病；由异变的寄生虫所感染，会随着时间快速恶化。需要紧急医疗照顾来防止死亡。爆发时间: 〔动态值〕s
+- **PassivationCarapaceBase**（钝化甲壳 [〔动态值〕]） — 每一层有5%概率闪避子弹伤害，并且减免5%的子弹伤害 ｜ XML: 最大5层；持续3秒；属性修改:受到远程伤害-5%；受击/伤害响应:5%概率，伤害归零/免伤，交由Miss处理，目标=Biological;-
+- **PhaseShift**（相位转移） — 相位转移中：免疫伤害且无视单位碰撞，常规状态下移速 -20% 且无法行动。剩余时间：〔动态值〕秒
+- **PhaseShiftPre**（相位转移装置充能中） — 正在充能进入相位转移。剩余时间：〔动态值〕秒 ｜ XML: 每施法者最多1层；持续4秒；属性修改:冷却速率×0；到期时触发效果:ApplyPhaseShift
+- **PhotonShield**（光子护盾） — 光子护盾：强化等离子屏障，移速 +0.1。 ｜ XML: 永久；属性修改:移速加成+0.1015
+- **PolarityShiftEnergyRegen**（电磁力场能量恢复加速） — 能量恢复增加〔动态值〕efts，技能冷却速度〔动态值〕X ｜ XML: 持续3秒
+- **PositivePolarity**（正电荷堆积） — [+] 大量正电荷堆积在单位表层，这或许是因为高能电磁力场的投射造成的，在1.5米内（3距离）若存在负电荷堆积，将会发生电性中和。
+- **PrismLaserOverheat**（棱镜晶体热阈值） — 棱镜激光晶体的热保护机制，在达到一定温度界线之后，弹射会暂时停用，低于热阈值之后恢复正常。当前热阈值：〔动态值〕/15
+- **ReducedVision**（视线降低） — 夜间视距和武器射程大幅降低；(需要开启夜视仪) ｜ XML: 定性:减益；属性修改:最大视野=8，武器射程-10
+- **Regenerator**（恢复器） — +100生命值恢复；+2能量恢复 ｜ XML: 永久；属性修改:生命回复+100/秒，能量回复+2/秒
+- **ReloadBonus**（重新装填加成） — TR天赋下的步兵在剩余1~15发子弹时换弹会获得此加成；增加30%的伤害和20%攻击速度，免疫卡壳，持续5秒；额外增加10发子弹，并且整合剩余的子弹
+- **RepairingTower**（Repairing Tower） — This unit is repairing a tower. ｜ XML: 持续10秒；属性修改:效果:禁用技能，效果:允许移动，DeathResponse()；受击/伤害响应:无参数伤害响应
+- **RongYanChongRegenCarapace**（再生甲壳） — 熔岩虫正在重构其外骨骼甲壳，期间持续高速再生生命值。持续时间结束后甲壳将会失效。 ｜ XML: 定性:增益；持续16秒
+- **RongYanChongSlow**（受到减速） — 移动速度降低 〔动态值〕%。 ｜ XML: 持续1秒；属性修改:移速倍率×0.83
+- **SDMCSDamageAmplifier**（弱抵抗力） — 受到的伤害放大15%，维持2秒。 ｜ XML: 定性:减益；持续2秒；受击/伤害响应:所受伤害×1.15
+- **SDMCSFakePeDamageBehavior**（严重伤害） — 该单位每秒损失3%生命值，维持2秒。 ｜ XML: 定性:减益；持续2秒
+- **SDMCSNerfA1**（致残射击） — 降低30%的攻击速度和移动速度，持续2秒。 ｜ XML: 定性:减益；持续2秒；属性修改:移速倍率×0.7，攻速倍率×0.7
+- **ScorpioPoison**（蝎毒） — 剧毒；来自蝎子尾部的剧毒，对身体造成剧烈伤害，暴露1分钟后将致死。 ｜ XML: 定性:减益；持续60秒；每0.25秒触发效果:AcidDamageDoT；到期时触发效果:ScorpioPoisonDeath
+- **Sprint**（冲刺） — 切换冲刺模式。冲刺会在8秒内增加1移动速度，但会越跑越慢。停止冲刺时15秒内恢复全部体力。"跑起来!" 〔说明取自 Button/Tooltip〕
+- **StynerBR2**（Styner BR-2） — 一种拥有更高的制止力的战斗步枪，比普通步枪更重，而且射速更慢。提升18点伤害，并且增加2点攻击范围，降低10%的攻击速度和0.05的移动速度。
+- **SuitMalfunction**（战斗服故障） — 雷暴雨导致你的作战服出现类似短路的故障；每秒流失8点能量，维持15秒 ｜ XML: 定性:减益；持续15秒；属性修改:能量回复-8/秒
+- **SystemRestore**（系统还原） — 免疫一次EMP冲击，60秒内只能触发一次 ｜ XML: 无直接数值/状态修改（纯标记或逻辑载体）
+- **SystemRestoreCooldown**（系统还原冷却） — 系统还原恢复中... ｜ XML: 定性:减益；持续60秒；属性修改:禁用行为:SystemRestore；开始时触发效果:RemoveSystemRestore；结束时触发效果:ApplySystemRestore
+- **TimeStopped**（时空异度能量干扰） — 该单位被时间停止装置影响 ｜ XML: 最大3层；永久；属性修改:时间流速倍率×0.7，侦测角度=0，雷达角度=0；特性:死亡期间仍生效
+- **TraumaticBrainInjury**（头部外伤） — 中等伤病；视野大幅缩小并丧失方向感。剩余时间: 〔动态值〕s ｜ XML: 定性:减益；持续94.5秒；属性修改:最大视野=5，加速度倍率×0.1，武器射程-5；其他:会延长持续时间
+- **UnidentifiedInfection**（不明性感染） — 微小伤病；由不明寄生虫所感染，造成1.2/s的持续伤害并降低2%攻击速度和移动速度。恶化时间: 〔动态值〕s
+- **Unpowered**（未启动） — 此单位的发动机处于关闭状态。 ｜ XML: 属性修改:效果:禁用技能，效果:禁止移动，效果:禁止转向，状态:无敌，状态:被动，状态:不可指挥
+- **Unpowered2**（未启动） — 此单位的发动机处于关闭状态。 ｜ XML: 属性修改:效果:禁用技能，效果:禁止移动，效果:禁止转向，状态:被动，状态:不可指挥；受击/伤害响应:无参数伤害响应
+- **Unstoppable**（无敌） — with love from Doom ｜ XML: 定性:增益；永久；属性修改:移速倍率×2，加速度倍率×2，攻速倍率×3，侦测范围=999，造成技能伤害+400%，造成近战伤害+400%，造成远程伤害+400%，造成溅射伤害+400%，生命回复倍率×1，护盾回复倍率×1，能量回复倍率×1，充能速率×2，冷却速率×2，变形速率×2，进度速率×2，排队速率×2，生成速率×2，菌毯速率×2；受击/伤害响应:伤害归零/免伤
+- **WeaponsHold**（禁用自动攻击） — 不会自动攻击射程内的敌人 ｜ XML: 永久；属性修改:状态:被动
+
+## 二、无官方 Tooltip，按行为 XML 归纳的效果（173 个）
+
+- **A10Acc** — 属性修改:移速倍率×1.42
+- **ADD** — 最大10层
+- **Ah25SpeedBoost** — 永久；属性修改:移速加成+0.4023
+- **AllyReveal** — 永久；属性修改:侦测范围=5，侦测目标=Heroic;Enemy,Missile；特性:死亡期间仍生效
+- **AntiGravity** — 永久
+- **ArmamentFSSelected** — 无直接数值/状态修改（纯标记或逻辑载体）
+- **ArmamentMainHero** — 最大1层
+- **AutoSwitchRounds** — 每2.1秒触发效果:DisToCry；开始时触发效果:DisToCry
+- **BinocularAIHero** — 每3.5秒触发效果:BinocularAISearchAreaHero
+- **BloodLustBuff** — 最大20层；永久；持续8秒；属性修改:造成远程伤害+1.5%；其他:刷新叠层
+- **BornToLead** — 永久；每2秒触发效果:BornToLeadEnum
+- **BurstFire**（Burst Fire） — 每1.5秒触发效果:BurstFirePause；开始时触发效果:BurstFireAS；结束时触发效果:BurstFireSwitch
+- **BurstFireFullyAutomatic** — 定性:增益
+- **BurstFireStacks** — 最大32层；其他:刷新叠层
+- **CBossM** — 无直接数值/状态修改（纯标记或逻辑载体）
+- **CRankM** — 永久；特性:死亡期间仍生效
+- **CSSurgeConverterDrain** — 定性:减益；最大1层；属性修改:能量回复-0.5/秒
+- **CYStoneWallSpellReducer** — 受击/伤害响应:伤害归零/免伤
+- **CZombieM** — 无直接数值/状态修改（纯标记或逻辑载体）
+- **CannotBeSlowed** — 永久；周期触发效果:NotSlowedAB
+- **CarryFuel** — 定性:减益；最大4层；属性修改:移速倍率×0.74
+- **CatchingUp** — 持续8秒；属性修改:移速加成+0.6484
+- **Choked**（Choked） — 持续3.1秒；属性修改:效果:禁止移动，效果:禁止转向，状态:昏迷，状态:无法攻击，状态:不可指挥；每3秒触发效果:ChokeFinish；其他:周期次数=1
+- **Choking**（Choking） — 持续3秒；属性修改:效果:禁止移动，效果:禁止转向，状态:昏迷，状态:无法攻击，状态:不可指挥
+- **Cleansing**（Cleansing...） — 持续2秒
+- **DamageTakenReducution80** — 受击/伤害响应:所受伤害×0.2
+- **DarkSealAI** — 每4秒触发效果:DarkSealSA
+- **DetonationHeavyNuclearMissile** — 结束时触发效果:SpawnDetonationHeavyNuclearMissile
+- **DifficultyModifier** — 最大15层；属性修改:移速倍率×1.015，生命护甲+0.4，造成近战伤害+10%，造成远程伤害+10%，最大生命+30%
+- **DifficultyModifierBoss** — 最大15层；属性修改:移速倍率×1.013，造成近战伤害+10%，造成远程伤害+10%，最大生命+8.5%
+- **DrainAI** — 每4秒触发效果:DrainSA
+- **EMPIndicator** — 持续10秒
+- **ENHASpeed** — 属性修改:移速倍率×1.3
+- **EncumberedStacks** — 定性:减益；最大65535层；属性修改:移速倍率×0.98；其他:刷新叠层
+- **Energetic** — 永久；属性修改:能量回复+1/秒；受击/伤害响应:无参数伤害响应
+- **EquipAS50** — 无直接数值/状态修改（纯标记或逻辑载体）
+- **EquipRifleBasic** — 无直接数值/状态修改（纯标记或逻辑载体）
+- **EscortingSlow** — 属性修改:移速加成-1.25，DeathResponse()；受击/伤害响应:无参数伤害响应
+- **Evasion10** — 永久；受击/伤害响应:10%概率，伤害归零/免伤，交由Miss处理，目标=Biological;-
+- **FSSAS** — 属性修改:造成远程伤害+50%
+- **FlareGunAIHero** — 每6秒触发效果:FlareGunAIEnumHero
+- **FragAIGrouporHero** — 每6秒触发效果:FragAISet
+- **FuelDischargeAIGroupHero** — 每6秒触发效果:FuelDischargeAISet
+- **GeneratorLeech** — 每1秒触发效果:GeneratorLeechSA
+- **GlazeGhost** — 继承模板:GlazeGeneric
+- **GlazeHellFire** — 继承模板:GlazeGeneric
+- **GlazeProdigy** — 继承模板:GlazeGeneric
+- **GroundFlareAIHero** — 每8秒触发效果:GFAIEnumHero
+- **HGEXAcc** — 最大10层；持续3秒；属性修改:攻速倍率×1.063；其他:刷新叠层
+- **HGEXDamageAmplifier** — 最大100层；持续1.5秒；受击/伤害响应:所受伤害×1.014；其他:刷新叠层
+- **HGLD** — 永久；属性修改:武器射程+3
+- **HGLDCooling** — 属性修改:移速加成+0.15
+- **Hawkeye** — 永久；属性修改:武器射程+2，侦测范围=15，侦测目标=-;Missile
+- **HurricaneAI** — 每2秒触发效果:HurricaneAISet
+- **Immunity2** — 受击/伤害响应:伤害归零/免伤
+- **Intellectual** — 永久；属性修改:属性Mechanical+8；受击/伤害响应:无参数伤害响应
+- **JTACAC130FireLocation** — 属性修改:移速下限=2.5，移速上限=2.5
+- **JTACAC130Range** — 永久；每1秒触发效果:JTACAC130RangeSA
+- **JTACAH92BlackfootTimedLifeVisual** — 继承模板:TimedLife；持续10秒；到期时触发效果:
+- **Jumped** — 持续2秒
+- **KillXPHalf** — 永久；属性修改:经验倍率×0.5；特性:死亡期间仍生效
+- **LSLR** — 永久
+- **LifeInstance** — 最大8层；永久；受击/伤害响应:伤害归零/免伤，交由FullHealthSet处理，可致死
+- **LiftBootsIn** — 持续5秒；属性修改:效果:禁用技能，效果:禁止移动，效果:禁止转向；开始时触发效果:LiftBootsInHeights
+- **MERCMk53OCSW** — 永久；属性修改:禁用行为:MERCEquipRifleBasic,MERCImprovedBattleRifle，禁用武器:MERCEM25R,MERCBattleRifleMk2,MERCW34Python，关联武器:MERCMk53Mod1；开始时触发效果:MERCTOEM25R；特性:死亡期间仍生效
+- **MERCPrimaryReloading** — 属性修改:状态:无法攻击，禁用技能:MERCReloadGrenadeLauncher,MERCReloadRailgun
+- **MERCRifleVisualOverride** — 属性修改:禁用行为:MERCEquipRifleBasic
+- **MERCSteadyAimAdjustment**（稳定瞄准调整） — 持续0.0625秒；属性修改:攻速倍率×0.99
+- **MERCWeaponryReloading** — 属性修改:禁用技能:ReloadHero,MERCReloadGrenadeLauncher,MERCReloadRailgun
+- **MERCXM35MAR** — 永久；属性修改:禁用行为:MERCEquipRifleBasic,MERCImprovedBattleRifle，禁用武器:MERCEM25R,MERCBattleRifleMk2,MERCW34Python，关联武器:MERCXM35Mod1；开始时触发效果:MERCTOEM25R；特性:死亡期间仍生效
+- **MOPFieldTuning** — 无直接数值/状态修改（纯标记或逻辑载体）
+- **MOPMechReloading** — 持续5秒；属性修改:状态:无法攻击，禁用技能:MOPReloadMech；到期时触发效果:MOPMechReloadingEnd
+- **MOPMechSuitEnergyConjoined** — 类型:CBehaviorConjoined；永久；特性:死亡期间仍生效；其他:半径=500，合体属性ShareLife=0，合体属性ShareEnergy=1，合体属性ShareAcquire=0
+- **MOPPilotReloading** — 属性修改:状态:无法攻击
+- **MOSBuff** — 最大100层；永久；特性:死亡期间仍生效
+- **MechPowerGlaze2** — 持续5秒
+  - 注：定义为旧版依赖包数据。
+- **MedicBTAI** — 每5秒触发效果:MedicBTAISA
+- **MedicNanoAI** — 每5秒触发效果:MedicNanoAISA
+- **MobileSensorMSNewHeartBeatRadar** — 定性:增益；永久；每0.1秒触发效果:MobileSensorMSNewHeartBeatRadarSearch；其他:建造中禁用
+- **MobileSensorMSNewPMCRadar** — 定性:增益；永久；每0.1秒触发效果:MobileSensorMSNewPMCRadarSearch；其他:建造中禁用
+- **Modifier22** — 永久；特性:死亡期间仍生效
+- **MotionSensorTimedLife** — 继承模板:TimedLife；持续270秒
+- **MotionSensorTimedLifeLegacy** — 继承模板:TimedLife；持续270秒；属性修改:DetectArc=0，Radar=55，RadarArc=358.9892，RadarFilters=-;Player,Ally,Neutral,RawResource,HarvestableResource,Missile,Destructible,Buried,Cloaked，DeathResponse()
+- **MultiControlModify** — 永久；特性:死亡期间仍生效
+- **MultiControlModify2** — 永久；特性:死亡期间仍生效
+- **MutatorStormCloudBlizzardDisable** — 无直接数值/状态修改（纯标记或逻辑载体）
+- **OrbitalStrikeEMPAbility**（Orbital Strike EMP Ability） — 持续10秒；属性修改:效果:禁用技能，效果:允许攻击，效果:允许移动，效果:显形，状态:禁止隐身
+- **OrbitalStrikeEMPMovement**（Orbital Strike EMP Movement） — 持续10秒；属性修改:效果:禁止移动，效果:禁止转向
+- **Overheat** — 定性:减益；最大160层；永久 ｜ 最大135层
+- **PDWExpertiseMoveCost**（冲锋枪专精） — 最大1层；永久；属性修改:移速加成-0.1
+- **PMCExplosionReduction** — 受击/伤害响应:50%概率，所受伤害×0.4，单次上限300
+- **PatrollingSlow** — 属性修改:移速加成-1.1015
+- **PermanentlyCloaked** — 无直接数值/状态修改（纯标记或逻辑载体）
+- **PetFollower** — 永久；每1秒触发效果:PetFollowerOffset
+- **PhaseShift3Sig** — 无直接数值/状态修改（纯标记或逻辑载体）
+- **PlayerHandicap** — 最大12层；属性修改:移速加成-0.0117，造成近战伤害-4%，造成远程伤害-4%，最大生命-4%
+- **PlayerModifier** — 最大12层；属性修改:移速加成+0.004，造成近战伤害+1.5%，造成远程伤害+1.5%，最大生命+0.6%
+- **Plus1MS** — 属性修改:移速加成+1，DeathResponse()；受击/伤害响应:无参数伤害响应
+- **Property2Add** — 永久；属性修改:属性Fitness+2，属性Mechanical+2，属性Dexterity+2；特性:死亡期间仍生效
+- **Pulled**（Pulled） — 持续5秒；属性修改:效果:禁止转向，效果:可折跃，状态:无法攻击，状态:无碰撞体积，状态:不可指挥
+- **PureBlood** — 永久
+- **QuickThinking** — 永久；受击/伤害响应:无参数伤害响应
+- **RACommandoCamouflageAI** — 受击/伤害响应:交由RACommandoCamouflageAIIO处理
+- **RAMTAV** — 定性:增益；属性修改:武器射程+2，生命护甲+17，武器扫描范围+2
+- **RankModifier** — 最大30层；永久；属性修改:移速加成+0.004，造成远程伤害+1.5%，最大生命-4；特性:死亡期间仍生效
+- **ReconnaissanceFieldCameraHeartBeatRadar** — 定性:增益；永久；每0.1秒触发效果:ReconnaissanceFieldCameraHeartBeatRadarSearch；其他:建造中禁用
+- **ReconnaissanceFieldCameraMotionRadar** — 定性:增益；永久；每0.1秒触发效果:ReconnaissanceFieldCameraMotionRadarSearch；其他:建造中禁用
+- **ReconnaissanceFieldCameraPMCRadar** — 定性:增益；永久；每0.1秒触发效果:ReconnaissanceFieldCameraPMCRadarSearch；其他:建造中禁用
+- **Region14GO** — 无直接数值/状态修改（纯标记或逻辑载体）
+  - 注：定义为旧版依赖包数据。
+- **RifleButtRA** — 属性修改:DeathResponse()；受击/伤害响应:无参数伤害响应；每1.5秒触发效果:RifleButtSearchArea
+- **RongYanChongSlowAura** — 每1秒触发效果:RongYanChongSlowEnum
+- **SHFeedSpent** — 最大1层
+- **SIEK** — 永久；属性修改:视野+2，受到技能伤害-20%，受到近战伤害-20%，受到远程伤害-20%，受到溅射伤害-20%，受到无触发伤害-20%；特性:死亡期间仍生效
+- **ShotgunDamageTurner01** — 持续0.25秒；属性修改:造成远程伤害+10%
+- **ShotgunDamageTurner03** — 持续0.25秒；属性修改:造成远程伤害+30%
+- **ShotgunDamageTurner07** — 持续0.25秒；属性修改:造成远程伤害+70%
+- **ShotgunDamageTurner10** — 持续0.25秒；属性修改:造成远程伤害+100%
+- **ShotgunDamageTurner15** — 持续0.25秒；属性修改:造成远程伤害+150%
+- **ShotgunDamageTurner20** — 持续0.25秒；属性修改:造成远程伤害+200%
+- **SingleRecalled** — 持续1.4秒；属性修改:状态:无敌
+- **SkyMatrixHealLock** — 定性:增益；永久
+- **StickyFuelWeaponRange**（粘性燃油） — 最大1层；永久；属性修改:武器射程+6，武器扫描范围+6
+- **SupremeSentinel4** — 属性修改:单位名称覆盖=UNIT/NEWNAME/SupremeSentinel4，生命护甲+10
+- **SupremeSentinel6** — 属性修改:单位名称覆盖=UNIT/NEWNAME/SupremeSentinel6，生命护甲+10
+- **Synthesizer** — 定性:增益；永久；属性修改:生命回复+0.203/秒，能量回复+0.203/秒
+- **Synthesizer2** — 定性:增益；永久；属性修改:生命回复+0.203/秒，能量回复+0.203/秒
+- **Synthesizer3** — 定性:增益；永久；属性修改:生命回复+0.203/秒，能量回复+0.203/秒
+- **TempInvu** — 定性:增益；持续8秒；属性修改:状态:无敌
+- **TempInvun3Sec** — 定性:增益；持续3秒；属性修改:状态:无敌
+- **TerrainDamageResponse1Hit** — 受击/伤害响应:伤害归零/免伤，交由TerrainTimedLifeImmediateApply处理
+- **TerrainDamageResponse2Hit6Second** — 受击/伤害响应:伤害归零/免伤，交由TerrainHitLifeSwitch6Second处理
+- **TerrainDamageResponse2HitImmediate** — 属性修改:效果:禁止移动，效果:禁止转向，禁用行为:CarWander；受击/伤害响应:伤害归零/免伤，交由TerrainHitLifeSwitchImmediate处理，目标=-;Hallucination
+- **TerranMinimapLargeDetonation** — 结束时触发效果:SpawnTerranMinimapLargeDetonation
+- **Thunderstorm** — 定性:减益；属性修改:移速倍率×0.96
+- **TimedLife5Sec** — 继承模板:TimedLife；持续5秒
+- **TimedLifeDetonationHeavyNuclearMissileCloud** — 继承模板:TimedLife；持续30秒
+- **ToughAsNails** — 永久；属性修改:属性Fitness+10；受击/伤害响应:无参数伤害响应
+- **TwinkleToes** — 永久；属性修改:移速加成+0.0585；受击/伤害响应:无参数伤害响应
+- **UACHeroSkinActive** — 最大1层；永久
+- **UACHeroSkinHideEquipment** — 最大1层；永久
+- **UACHeroSkinNoAttackAnim** — 最大1层；永久
+- **UACHeroSkinNoWhiteRing** — 最大1层；永久
+- **UACJGCursorDCM6200I** — 最大1层；永久
+- **UACJGCursorSimple** — 最大1层；永久
+- **UACJTACCursorSimple** — 最大1层；永久
+- **UACTeamReviveAvailable** — 最大1层；永久
+- **UAC_IndicatorFadeDelay** — 持续12秒
+- **UndeadChargeAI** — 属性修改:DeathResponse()；受击/伤害响应:无参数伤害响应；每20秒触发效果:ChargeAIEnum
+- **UnstoppableT1** — 属性修改:移速倍率×1.075，攻速倍率×1.25，造成技能伤害+40%，造成近战伤害+40%，造成远程伤害+40%，造成溅射伤害+40%；受击/伤害响应:所受伤害×0.833；其他:需求=UnstoppableT1
+- **VeteranCostOnly** — 永久；属性修改:最大生命-70%
+- **WT_Cooldown** — 永久；属性修改:冷却速率×1.6，充能速率×1.6
+- **WT_Damage** — 永久；属性修改:造成远程伤害+60%
+- **WhizKid** — 永久；属性修改:侦测角度=0，雷达角度=0，造成技能伤害+30%，最大护盾+10，护盾回复+0.5/秒
+- **WhizKidApplyToAbility** — 永久；属性修改:造成技能伤害+30%
+- **YFWEYZ** — 定性:减益；永久
+- **YiZhiZhanDouAndMove** — 属性修改:效果:禁用武器，效果:禁止移动，状态:SuppressCombat，状态:不可指挥
+  - 注：定义为旧版依赖包数据。
+- **dbHero094rAI** — 每1秒触发效果:dbHero094rAIEnum
+  - 注：定义为旧版依赖包数据。
+- **dbHero094rAI2** — 每1秒触发效果:dbHero094rAI2Enum
+  - 注：定义为旧版依赖包数据。
+- **dbHero09_1_4_00** — 持续1.9秒；结束时触发效果:SuicideRemove
+  - 注：定义为旧版依赖包数据。
+- **dbbe_viewj_0j675** — 持续0.675秒；结束时触发效果:SuicideRemove
+  - 注：定义为旧版依赖包数据。
+- **dbbe_viewj_2j1** — 持续2.1秒；结束时触发效果:SuicideRemove
+  - 注：定义为旧版依赖包数据。
+- **dbbe_viewj_2j25** — 持续2.25秒；结束时触发效果:SuicideRemove
+  - 注：定义为旧版依赖包数据。
+- **dbbe_viewj_2j252** — 持续2.8秒；结束时触发效果:SuicideRemove
+  - 注：定义为旧版依赖包数据。
+- **dbdo09_1_0t_012** — 受击/伤害响应:交由dbhy_09_1_0t处理
+  - 注：定义为旧版依赖包数据。
+- **dbdo09_1_0t_16** — 持续7秒
+  - 注：定义为旧版依赖包数据。
+- **dbdo09_1_4r_02** — 持续2.05秒；属性修改:移速上限=7.25，移速下限=7.25，状态:UnitAttrOnHover，状态:无碰撞体积；结束时触发效果:hy_n_e_052
+  - 注：定义为旧版依赖包数据。
+- **dbdo14_1_2w_08** — 持续7秒；属性修改:禁用技能:dbnu14_1_0t,dbnu14_1_1q,dbnu14_1_3e,dbnu14_1_4r,dbnu14_2_0t,dbnu14_2_1q,dbnu14_2_4r
+  - 注：定义为旧版依赖包数据。
+- **dbdo14_1_4r** — 持续3.08秒；属性修改:移速上限=7，移速加成+4.3984，效果:禁用武器，效果:允许移动，效果:指令不可打断，状态:被动，状态:无法攻击，状态:无碰撞体积，状态:不可指挥；每0.3秒触发效果:dbhy_14_1_4r_01；开始时触发效果:dbhy_14_1_4r_01；结束时触发效果:dbhy_14_1_4r_012
+  - 注：定义为旧版依赖包数据。
+- **dbdo14_1_4r_01** — 持续1.9秒；属性修改:效果:禁用武器，状态:无法攻击，状态:无碰撞体积，状态:不可指挥
+  - 注：定义为旧版依赖包数据。
+- **dbdo14_1_4r_02** — 持续11.2秒；每1.39秒触发效果:dbhy_14_1_4r_13；开始时触发效果:dbhy_14_1_4r_13；结束时触发效果:KillRemove；其他:周期次数=8
+  - 注：定义为旧版依赖包数据。
+- **dbdo14_2_4r** — 每0.49秒触发效果:dbhy_14_2_4r；开始时触发效果:dbhy_14_2_4r
+  - 注：定义为旧版依赖包数据。
+- **dbdo14_2_4r_02** — 持续2.8秒；属性修改:效果:禁用技能，效果:禁用武器，效果:禁止转向，状态:被动，状态:无法攻击，状态:SuppressTech
+  - 注：定义为旧版依赖包数据。
+- **yizhizhuanshen** — 属性修改:效果:禁止转向
+  - 注：定义为旧版依赖包数据。
+
+## 三、当前缓存中找不到行为定义（8 个）
+
+以下 ID 在源码中被 UnitBehaviorAdd/Remove 引用，但不在当前 UAC 扩展包/地图包的行为目录里（多数是暴雪基础依赖中的标准行为或纯逻辑标记），效果未从 XML 证实：
+
+BurstFire2, CritterWander, DamageTakenNone, Invulnerable, KillsToCaster, KillszToCaster, NoDraw, PsiDecimatorDamage
+
