@@ -316059,12 +316059,6 @@
         <Value>true</Value>
         <ValueType Type="bool"/>
     </Element>
-    <Element Type="Param" Id="538F4347">
-        <Variable Type="Variable" Id="3925FF60"/>
-    </Element>
-    <Element Type="Param" Id="6585ABCC">
-        <Parameter Type="ParamDef" Id="E4939A32"/>
-    </Element>
     <Element Type="Param" Id="96C0F674">
         <ParameterDef Type="ParamDef" Library="Ntve" Id="51567265"/>
         <Preset Type="PresetValue" Library="Ntve" Id="1E7A4625"/>
@@ -316085,16 +316079,6 @@
         <ParameterDef Type="ParamDef" Library="Ntve" Id="ABB380C4"/>
         <Value>1</Value>
         <ValueType Type="int"/>
-    </Element>
-    <Element Type="Param" Id="05A381F6">
-        <Variable Type="Variable" Id="9EA178F4"/>
-        <Array Type="Param" Id="3E5E4F4F"/>
-    </Element>
-    <Element Type="Param" Id="3E5E4F4F">
-        <Parameter Type="ParamDef" Id="E4939A32"/>
-    </Element>
-    <Element Type="Param" Id="AD188B12">
-        <Variable Type="Variable" Id="3925FF60"/>
     </Element>
     <Element Type="Param" Id="BCF13187">
         <ParameterDef Type="ParamDef" Library="Ntve" Id="51567265"/>
@@ -322564,15 +322548,6 @@
         <Value>true</Value>
         <ValueType Type="bool"/>
     </Element>
-    <Element Type="Param" Id="40DD8FF5">
-        <Variable Type="Variable" Id="9F67318B"/>
-    </Element>
-    <Element Type="Param" Id="D2FCA076">
-        <FunctionCall Type="FunctionCall" Id="9919F7E9"/>
-    </Element>
-    <Element Type="FunctionCall" Id="9919F7E9">
-        <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000053"/>
-    </Element>
     <Element Type="Param" Id="84FD7C07">
         <ParameterDef Type="ParamDef" Library="Ntve" Id="51567265"/>
         <Preset Type="PresetValue" Library="Ntve" Id="1E7A4625"/>
@@ -322683,19 +322658,6 @@
         <ParameterDef Type="ParamDef" Library="Ntve" Id="ABB380C4"/>
         <Value>1</Value>
         <ValueType Type="int"/>
-    </Element>
-    <Element Type="Param" Id="89A9A555">
-        <Variable Type="Variable" Id="9EA178F4"/>
-        <Array Type="Param" Id="BB68A2A4"/>
-    </Element>
-    <Element Type="Param" Id="BB68A2A4">
-        <FunctionCall Type="FunctionCall" Id="F8F91B59"/>
-    </Element>
-    <Element Type="FunctionCall" Id="F8F91B59">
-        <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000053"/>
-    </Element>
-    <Element Type="Param" Id="6A6FBC6C">
-        <Variable Type="Variable" Id="9F67318B"/>
     </Element>
     <Element Type="Param" Id="B5F33C0A">
         <ParameterDef Type="ParamDef" Library="Ntve" Id="51567265"/>
