@@ -7075,8 +7075,11 @@ void gf_UpdateSIDialogforPlayer (int lp_player) {
     // Implementation
     lv_int = 1;
     for ( ; ( (auto9046E69A_ai >= 0 && lv_int <= auto9046E69A_ae) || (auto9046E69A_ai < 0 && lv_int >= auto9046E69A_ae) ) ; lv_int += auto9046E69A_ai ) {
-        libNtve_gf_SetDialogItemDesaturated(gv_sIDialogButtons[lv_int], false, PlayerGroupSingle(lp_player));
-        libNtve_gf_SetDialogItemTooltip(gv_sIDialogButtons[lv_int], (gv_sIname[lv_int] + StringExternal("Param/Value/DD5605BF") + gv_sIdescription[lv_int]), PlayerGroupSingle(lp_player));
+        if ((gv_sIunlocked[lv_int][lp_player] == true) && (gv_sIXPminimum[gv_playerRankSet[lp_player]][lv_int] != 0)) {
+            libNtve_gf_SetDialogItemDesaturated(gv_sIDialogButtons[lv_int], false, PlayerGroupSingle(lp_player));
+            libNtve_gf_SetDialogItemTooltip(gv_sIDialogButtons[lv_int], (gv_sIname[lv_int] + StringExternal("Param/Value/DD5605BF") + gv_sIdescription[lv_int]), PlayerGroupSingle(lp_player));
+        }
+
     }
 }
 
@@ -27817,9 +27820,8 @@ bool gt_LearnChargeRefund_Func (bool testConds, bool runActions) {
 
 //--------------------------------------------------------------------------------------------------
 void gt_LearnChargeRefund_Init () {
-    // Disabled: MOS learn abilities now use standard CAbilLearn points (PointsPerLevel) without shared manual charges.
-    // The previous refund workaround could block learning when no charge was available.
-    return;
+    gt_LearnChargeRefund = TriggerCreate("gt_LearnChargeRefund_Func");
+    TriggerAddEventUnitLearnProgress(gt_LearnChargeRefund, null, c_unitProgressStageComplete);
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -31669,7 +31671,7 @@ bool gt_Commandsi_Func (bool testConds, bool runActions) {
 
     lv_loopint = 1;
     for ( ; ( (auto2632D3C9_ai >= 0 && lv_loopint <= auto2632D3C9_ae) || (auto2632D3C9_ai < 0 && lv_loopint >= auto2632D3C9_ae) ) ; lv_loopint += auto2632D3C9_ai ) {
-        if ((gv_playerHeroes[EventPlayer()] != null) && (gv_sIDialogButtons[lv_loopint] == EventDialogControl()) && (gv_playerSIcount[EventPlayer()] < 2) && (gv_playerSIsused[1][EventPlayer()] != lv_loopint) && (gv_playerSIsused[2][EventPlayer()] == 0)) {
+        if ((gv_playerHeroes[EventPlayer()] != null) && (gv_sIDialogButtons[lv_loopint] == EventDialogControl()) && (gv_sIunlocked[lv_loopint][EventPlayer()] == true) && (gv_playerSIcount[EventPlayer()] < 2) && (gv_playerSIsused[1][EventPlayer()] != lv_loopint) && (gv_playerSIsused[2][EventPlayer()] == 0) && (gv_sIXPminimum[gv_playerRankSet[EventPlayer()]][lv_loopint] != 0)) {
             if ((gv_playerSIsused[1][EventPlayer()] == 0)) {
                 lv_sIindex = 1;
                 gv_playerSIsused[1][EventPlayer()] = lv_loopint;
@@ -37275,7 +37277,7 @@ void InitTriggers () {
     gt_HelicopterAI_Init();
     gt_ArmyModifier_Init();
     gt_RocketWarning_Init();
-    // gt_LearnChargeRefund_Init(); // disabled: standard learn-point flow
+    gt_LearnChargeRefund_Init();
     gt_Disarm_Init();
     gt_CycloneMissileWarning_Init();
     gt_SpawnedUnitVision_Init();
