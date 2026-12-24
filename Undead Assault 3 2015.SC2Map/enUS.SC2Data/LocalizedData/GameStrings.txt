@@ -2321,9 +2321,8 @@ ItemClass/Name/WeaponShotgun=WeaponShotgun
 ItemDummy=
 JumpUp=Cannot jump up cliffs
 Kills=Kill Count
-LoadingScreen/TextBody=<s val="ArmoryTitle">OPORD Number 294</s><n/><c val="008000">Situation:</c> Minor outbreaks have been reported in Thalim.<n/><c val="008000">Mission:</c> Provide security for the Thalim AO.<n/><c val="008000">Execution:</c> Your squad will air assault into LZ Wolverine, then proceed on foot to conduct a KLE with the local mayor.<n/><c val="008000">Support:</c> ISR assets, SWT, and AWT will be on call. CAS will be on station at 0600.<n/><c val="008000">Control:</c> Ravensword Main (battallion) will be monitoring your mission and receiving all reports.
-LoadingScreen/Tip= Press <c val="0051D7">\</c> to toggle the HUD on/off.<n/>You can import progress from Undead Assault 3! Type "-help import" for more information.
-LoadingScreen/Title=<s val="ArcadeFighterExtraLife">Undead Assault 3</s>
+LoadingScreen/TextBody=<s val="ArmoryTitle">第294号作战命令</s><n/><c val="008000">态势：</c> 有报告称塔利姆出现小规模爆发。<n/><c val="008000">任务：</c> 为塔利姆行动区域提供安全保障。<n/><c val="008000">执行：</c> 你的分队将空袭突入"狼獾"着陆区，随后徒步前往，与当地市长进行KLE。<n/><c val="008000">支援：</c> 情报、监视与侦察（ISR）资产、SWT和AWT将随时待命。空中打击（CAS）将于0600进入待命位置。<n/><c val="008000">指挥控制：</c> "渡鸦剑"主指挥所（营级）将监控你的任务并接收所有报告。
+LoadingScreen/Title=<s val="ArcadeFighterExtraLife">不死突袭3</s>
 MapInfo/Player00/Name=Locals
 MapInfo/Player01/Name=Player 1
 MapInfo/Player02/Name=Player 2
