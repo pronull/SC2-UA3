@@ -27,19 +27,19 @@ Abil/Name/CallForFirePL=火力呼唤 PL
 Abil/Name/CallforCAS=呼叫CAS
 Abil/Name/Camouflage=伪装
 Abil/Name/ChargerCharge=充电器充电
-Abil/Name/ChooseAutomaticRifleman=选择自动步枪手
-Abil/Name/ChooseCavalryScout=选择骑兵侦察兵
+Abil/Name/ChooseAutomaticRifleman=选择机枪兵
+Abil/Name/ChooseCavalryScout=选择游骑兵
 Abil/Name/ChooseCombatEngineer=选择战斗工程师
-Abil/Name/ChooseCombatMedic=选择战斗医护人员
+Abil/Name/ChooseCombatMedic=选择战场医护兵
 Abil/Name/ChooseCyborg=选择赛博格
 Abil/Name/ChooseFireSupportSpecialist=选择火力支援专家
-Abil/Name/ChooseFlamethrower=选择火焰喷射器
+Abil/Name/ChooseFlamethrower=选择喷火兵
 Abil/Name/ChooseGhost=选择幽灵
-Abil/Name/ChooseJavelinGunner=选择标枪手
+Abil/Name/ChooseJavelinGunner=选择爆破手
 Abil/Name/ChoosePlatoonLeader=选择排长
 Abil/Name/ChooseRifleman=选择步枪兵
 Abil/Name/ChooseSDM=选择SDM
-Abil/Name/ChooseSFAAT=选择 SFAAT
+Abil/Name/ChooseSFAAT=选择安保队长
 Abil/Name/Claymore=克莱莫尔
 Abil/Name/ClaymoreCS=克莱莫尔CS
 Abil/Name/ClaymoreItem=克莱莫尔物品
@@ -123,7 +123,7 @@ Abil/Name/InventoryGeneric=库存通用
 Abil/Name/IonCannon=离子炮
 Abil/Name/IonCannonGhost=离子炮幽灵
 Abil/Name/JAG108Missile=JAG 108导弹
-Abil/Name/JavelinSkills=标枪技能
+Abil/Name/JavelinSkills=爆破技能
 Abil/Name/Jump=跳跃
 Abil/Name/LLDR=LLDR
 Abil/Name/LaserDesignatorCAV=激光指示器
@@ -133,20 +133,20 @@ Abil/Name/LaserDesignatorPL=激光指示仪PL
 Abil/Name/Leadership=领导层
 Abil/Name/LeadershipSkills=领导能力
 Abil/Name/Leap=Leap
-Abil/Name/LearnAbilitiesAutomaticRifleman=学习技能自动步枪手
-Abil/Name/LearnAbilitiesCavalryScout=学习能力 骑兵侦察兵
+Abil/Name/LearnAbilitiesAutomaticRifleman=学习技能机枪兵
+Abil/Name/LearnAbilitiesCavalryScout=学习能力 游骑兵
 Abil/Name/LearnAbilitiesCombatEngineer=学习能力 战斗工程师
-Abil/Name/LearnAbilitiesCombatMedic=学习技能 战斗医护
+Abil/Name/LearnAbilitiesCombatMedic=学习技能 战场医护
 Abil/Name/LearnAbilitiesCyborg=学习能力：赛博格
 Abil/Name/LearnAbilitiesFSS=学习技能 FSS
-Abil/Name/LearnAbilitiesFlamethrower=学习技能 火焰喷射器
+Abil/Name/LearnAbilitiesFlamethrower=学习技能 喷火兵
 Abil/Name/LearnAbilitiesGhost=学习能力幽灵
-Abil/Name/LearnAbilitiesJavelinGunner=学习技能 标枪手
+Abil/Name/LearnAbilitiesJavelinGunner=学习技能 爆破手
 Abil/Name/LearnAbilitiesMOS=学习技能 MOS
 Abil/Name/LearnAbilitiesPlatoonLeader=学习能力 排长
 Abil/Name/LearnAbilitiesRifleman=学习技能：步枪手
 Abil/Name/LearnAbilitiesSDM=学习能力SDM
-Abil/Name/LearnAbilitiesSFAAT=学习技能 SFAAT
+Abil/Name/LearnAbilities喷火兵=学习技能 喷火兵
 Abil/Name/LickerTongue=舔舌头
 Abil/Name/LiftBoots=升高靴
 Abil/Name/M1SentryGun=M1哨兵炮
@@ -158,7 +158,7 @@ Abil/Name/MK79SentryGun=MK79哨兵炮
 Abil/Name/MRL=MRL
 Abil/Name/MarksmanSkills=神射手技能
 Abil/Name/Marksmanship=射击技巧
-Abil/Name/MarksmanshipMedic=射击医护人员
+Abil/Name/MarksmanshipMedic=射击医护兵
 Abil/Name/MinervaCharge=密涅瓦·冲锋
 Abil/Name/MiniInventoryFlame=MiniInventory Flame
 Abil/Name/MiniInventoryMG=MiniInventory MG
@@ -524,7 +524,7 @@ Behavior/Tooltip/RapidFire3=攻击速度大幅提升，但代价是移动和射�
 Behavior/Tooltip/RapidFire4=攻击速度大幅提升，但代价是移动和射程受限，且持续消耗能量。
 Behavior/Tooltip/RapidFireLN=攻击速度大幅提升，但代价是移动和射程受限。
 Behavior/Tooltip/SOFAR=特种作战部队突击步枪（SOF - AR）于2050年代开发，以适应特种作战装备的快速装备升级。SOF-AR模块化且精准<n/>。<c val="FF8000">伤害提升50%，射程增加3，装填时间缩短15%，暴击率提升7.5%（减3骰面）。</c>
-Behavior/Tooltip/SelfPreservation=这个单位试图通过避免冲突来存活。<n/><n/>获得<c val="00FF00">10%</c> <c val="FF8000">移动速度</c>，<c val="00FF00">无敌</c>，但代价是<c val="FF0000">无法攻击</c>。持续时间取决于SFAAT领导层的整体水平。<n/>
+Behavior/Tooltip/SelfPreservation=这个单位试图通过避免冲突来存活。<n/><n/>获得<c val="00FF00">10%</c> <c val="FF8000">移动速度</c>，<c val="00FF00">无敌</c>，但代价是<c val="FF0000">无法攻击</c>。持续时间取决于喷火兵领导层的整体水平。<n/>
 Behavior/Tooltip/SmokeGrenade=烟雾会降低单位移动速度50%，攻击距离减少4，并将最大视野限制为13。
 Behavior/Tooltip/Spawned=这个单位刚刚生成。
 Behavior/Tooltip/SpitterAcid=该单位被喷射器击中，导致移动速度和持续伤害下降。
@@ -545,16 +545,16 @@ Belt Linking=太多回合了
 Belt Linking Mags=杂志不够多
 Belt Linking Rnds=太多回合了
 Button/Name/11APlatoonLeader=11A - 排长
-Button/Name/11BJavelinGunner=11B - 标枪手
-Button/Name/11BSFAAT=11B - SFAAT
-Button/Name/11BSquadDesignatedMarksman=11B——小队指定射手
-Button/Name/12BCombatEngineer=12B - 战斗工兵
+Button/Name/11BJavelinGunner=11B - 爆破手
+Button/Name/11BSFAAT=11B - 安保队长
+Button/Name/11BSquadDesignatedMarksman=11B - 神射手
+Button/Name/12BCombatEngineer=12B - 战场工程师
 Button/Name/13FFireSupportSpecialist=13F - 火力支援专家
 Button/Name/18GGhost=18G - 幽灵
 Button/Name/18OCyborg=18O - 赛博格
 Button/Name/40mmGrenades=40毫米手榴弹
 Button/Name/68WCombatMedic=68W - 战地医护
-Button/Name/74DFlamethrower=74D - 火焰喷射器
+Button/Name/74DFlamethrower=74D - 喷火兵
 Button/Name/APRounds=AP回合
 Button/Name/ATRocket=AT 火箭
 Button/Name/ATRocketLN=AT 火箭
@@ -565,7 +565,7 @@ Button/Name/AmmoCase=弹药箱
 Button/Name/AnabolicPerformanceEnhancement=合成代谢性能提升
 Button/Name/ArcCell=弧形单元
 Button/Name/AttackWeaponsTeam=攻击武器小组
-Button/Name/AutomaticRifleman=11B - 自动步枪兵
+Button/Name/AutomaticRifleman=11B - 机枪兵
 Button/Name/BCA=BCA
 Button/Name/BMDD=BMDD
 Button/Name/Barricade=路障
@@ -661,7 +661,7 @@ Button/Name/IndirectFireSupport=间接火力支援
 Button/Name/Inventory=库存
 Button/Name/IonCannon=离子炮
 Button/Name/JAG108Missile=JAG 108导弹
-Button/Name/JavelinSkills=标枪技能
+Button/Name/JavelinSkills=爆破技能
 Button/Name/JointFiresObserver=联合火力观察员
 Button/Name/Jump=跳跃
 Button/Name/KEC=KEC
@@ -742,8 +742,8 @@ Button/Name/Reload=重新加载
 Button/Name/RepairCE=修复
 Button/Name/Revive=复活
 Button/Name/RifleButt=步枪托
-Button/Name/Rifleman=11B——步枪兵
-Button/Name/Rifleman2=19D - 骑兵侦察兵
+Button/Name/Rifleman=11B-步枪兵
+Button/Name/Rifleman2=19D - 游骑兵
 Button/Name/RiflemanSkills=步枪手技能
 Button/Name/SAMSitePacked=SAM站点已打包
 Button/Name/SITREP=情况报告
@@ -776,16 +776,16 @@ Button/Name/USMCR=美国MCR
 Button/Name/WhitePhosphorous=白磷
 Button/Name/immediateSmoke=立即烟雾
 Button/Tooltip/11APlatoonLeader=MOS：11A（步兵） 角色：排长<n/>排长通常是中尉。他们的任务是做出战术决策并协调排队。他们从军官候补学校毕业生到退役士官都有，通常拥有大量“理论”知识，而排士官长则更有经验和智慧。技能：<n/>-士兵技能<n/>-神射手<n/>-等离子手榴弹<n/>-领导技能
-Button/Tooltip/11BJavelinGunner=军种：11B（步兵） 职责：标枪手<n/>标枪射手在排内被指定，并接受过标枪专用训练。技能：<n/>-士兵技能<n/>-标枪技能<n/>-反坦克火箭<n/>-高爆火箭
-Button/Tooltip/11BSFAAT=军种：11B（步兵） 职责：SFAAT<n/>安全部队援助顾问队的设立，是为了让经验丰富的正规军士兵能够大规模训练本地部队。如今，SFAATs被部署以在疫情爆发时提升当地安全。能力：<n/>-士兵技能<n/>-射击<n/>-领导力<n/>-训练
+Button/Tooltip/11BJavelinGunner=军种：11B（步兵） 职责：爆破手<n/>爆破手在排内被指定，并接受过爆破专用训练。技能：<n/>-士兵技能<n/>-爆破技能<n/>-反坦克火箭<n/>-高爆火箭
+Button/Tooltip/11BSFAAT=军种：11B（步兵） 职责：安保<n/>安全部队援助顾问队的设立，是为了让经验丰富的正规军士兵能够大规模训练本地部队。如今，喷火兵s被部署以在疫情爆发时提升当地安全。能力：<n/>-士兵技能<n/>-射击<n/>-领导力<n/>-训练
 Button/Tooltip/11BSquadDesignatedMarksman=MOS 11B（步兵）角色：班组指定射手<n/>SDM是精挑细选、射击表现优异的士兵。他们通常配发专用光学设备或远程步枪以进行监视。<n/>能力：<n/>-士兵技能<n/>-射击<n/>-速射<n/>-神射手技能<n/>-单分子线
-Button/Tooltip/12BCombatEngineer=MOS：12B（战斗工兵）<n/>战斗工兵接受为期一年的特殊训练，涵盖在创新野战环境中建造战场关键基础设施（桥梁、坡道等）、障碍物的创建与布置以及爆破。能力：<n/>-士兵技能<n/>-集束火箭<n/>-安全<n/>-工程技能
+Button/Tooltip/12BCombatEngineer=MOS：12B（战场工程师）<n/>战场工程师接受为期一年的特殊训练，涵盖在创新野战环境中建造战场关键基础设施（桥梁、坡道等）、障碍物的创建与布置以及爆破。能力：<n/>-士兵技能<n/>-集束火箭<n/>-安全<n/>-工程技能
 Button/Tooltip/13FFireSupportSpecialist=MOS：13F（火力支援专家）<n/>火力支援专家接受AIT的专业培训，以学习呼叫火力。随后，他们学习其他形式的间接火力（IDF）、轨道火力支援（OFS）和空中支援。能力：<n/>- 士兵技能<n/> - 火力呼叫<n/> - 联合火力 观察员<n/> - 间接火力支援
 Button/Tooltip/18GGhost=MOS：18G（幽灵）<n/>幽灵战机在美军首次投入元弹性（meta-flex）实战后被引入，使人员和装备隐形。幽灵是一种高度全面的特种作战部队，用于在极其敌对的区域进行远程监视和侦察，并伏击毫无防备的敌人。<n/>能力：<n/>- 等离子手榴弹<n/> - 射击术<n/> - 幽灵技能<n/> - 战斗增强
-Button/Tooltip/18OCyborg=MOS：180 角色：赛博<n/>格 赛博格是军队中新加入的成员。它们与战衣技术集成，赋予它们超人能力。成为赛博格是一种承诺——只有最忠诚的特种部队候选人才有机会为战斗事业永久改变身体。能力：<n/>-集束火箭<n/>-压制火<n/>力-力量<n/>-隐身<n/>-敏捷
+Button/Tooltip/18OCyborg=MOS：180 角色：赛博<n/>格 赛博格是军队中新加入的成员。它们与战衣技术集成，赋予它们超人能力。成为赛博格是一种承诺——只有最忠诚的特种部队候选人才有机会为战斗事业永久改变身体。能力：<n/>-集束火箭<n/>-压制火力<n/>-力量<n/>-工程<n/>-敏捷
 Button/Tooltip/40mmGrenadeItem=向目标点发射一枚40毫米手榴弹，造成600点伤害。<n/><c val="FF0000">爆炸物伤害盟友。</c>
 Button/Tooltip/40mmGrenades=把手榴弹装进MGL。
-Button/Tooltip/68WCombatMedic=MOS：68W（医疗专家）<n/> 医疗专家主要负责提供紧急医疗治疗、有限的初级保健以及健康保护，以及从受伤或疾病点撤离。在陆军中，医疗专家常被称为“战斗医护人员”，因为该军种中的一些士兵被分配到陆军作战单位部署，直接在战场上提供紧急医疗救治。其他健康护理专家被派驻军事医院和诊所，协助医生和护士满足患者的医疗需求。<n/><n/><n/>能力：<n/>-士兵技能<n/>-急救<n/>-强化<n/>-复活
+Button/Tooltip/68WCombatMedic=MOS：68W（医疗专家）<n/> 医疗专家主要负责提供紧急医疗治疗、有限的初级保健以及健康保护，以及从受伤或疾病点撤离。在陆军中，医疗专家常被称为“战场医护兵”，因为该军种中的一些士兵被分配到陆军作战单位部署，直接在战场上提供紧急医疗救治。其他健康护理专家被派驻军事医院和诊所，协助医生和护士满足患者的医疗需求。<n/><n/><n/>能力：<n/>-士兵技能<n/>-急救<n/>-强化<n/>-复活
 Button/Tooltip/74DFlamethrower=MOS：74D（CBRN） 角色：火焰喷射<n/>器在初期爆发时被重新引入，因其在战斗中被证明有效。伦理问题被搁置一旁，因为患者通常感受不到疼痛。<n/>能力：<n/>-士兵技能<n/>-燃料释放<n/>-等离子盾<n/>-重力子充能<n/>-凝固汽油弹
 Button/Tooltip/AH25Hunter=战术打击机。<n/><n/><c val="#ColorAttackInfo">能攻击地面单位。</c>
 Button/Tooltip/APRounds=带有铜芯的特殊弹药，设计用来穿透装甲。<n/><n/><c val="FF8000"> 增加伤害 <d ref="Behavior,APRounds,Modification[0].DamageDealtFraction[Ranged] * 100" precision="2"/>%。</c><n/>
@@ -802,11 +802,11 @@ Button/Tooltip/ArcCell=一个自给自足的反应堆，安装在战衣上，每
 Button/Tooltip/Ares=快速近战生物。可以变身成毒虫。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
 Button/Tooltip/Aspectus=<c val="FF0000">精通间接火力支援的PMC。</c>
 Button/Tooltip/AttackWeaponsTeam=呼叫1名AH-25猎人，在18秒内摧毁该区域的敌人。
-Button/Tooltip/AutomaticRifleman=军种：11B（步兵） 职责：自动步枪兵<n/>自动步枪兵通过机枪的战术使用提供火力支援。AR是小队的重要组成部分，为小队提供火力基础，让小队有足够的机动空间。能力：<n/>-士兵技能<n/>-射击<n/>-压制火<n/>力-联结
+Button/Tooltip/AutomaticRifleman=军种：11B（步兵） 职责：机枪兵<n/>机枪兵通过机枪的战术使用提供火力支援。AR是小队的重要组成部分，为小队提供火力基础，让小队有足够的机动空间。能力：<n/>-士兵技能<n/>-射击<n/>-压制火力<n/>-弹链<n/>-火弹
 Button/Tooltip/BCA=β细胞分析仪（BCA）是一种血液采样设备，检测感染准确率高达90%。
 Button/Tooltip/BMDD=战场监测检测设备
 Button/Tooltip/Barricade=筑起一道用吸引激素覆盖的坚不可摧的屏障。被攻击者会优先消灭路障而非附近单位。虽然是无生命的，但如果被感染者靠近，他们会轻易击杀路障。<n/><n/><c val="00FF00">如果放置在较远且堵塞的区域，效果最佳。</c>
-Button/Tooltip/BarricadeLN=筑起一道用吸引激素覆盖的坚不可摧的屏障。<n/><n/>被攻击者会优先消灭路障而非附近单位。不是设计来承受伤害的。每位 LN 战斗工兵在任何时刻最多只能维持 1 辆 Barricade 或 M1 哨兵。<n/><n/><c val="00FF00">放在较远且堵塞的区域时效果最佳。<n/>LN战斗工兵作为一个团队行动，所以只有布置的总人数。</c><n/><c val="FF0000">如果LN战斗工程师不足以维持它，它就会阵亡。</c>
+Button/Tooltip/BarricadeLN=筑起一道用吸引激素覆盖的坚不可摧的屏障。<n/><n/>被攻击者会优先消灭路障而非附近单位。不是设计来承受伤害的。每位 LN 战场工程师在任何时刻最多只能维持 1 辆 Barricade 或 M1 哨兵。<n/><n/><c val="00FF00">放在较远且堵塞的区域时效果最佳。<n/>LN战场工程师作为一个团队行动，所以只有布置的总人数。</c><n/><c val="FF0000">如果LN战斗工程师不足以维持它，它就会阵亡。</c>
 Button/Tooltip/BattleFocus=加快队伍的大脑运转，提升反应速度，并有效地拖慢战场节奏。<n/><n/><c val="FF8000">持续8秒。</c><n/><c val="FF8000">不会以任何方式改变游戏结果，只是提供更多时间进行微操。</c>
 Button/Tooltip/BattleWalker=反装甲机甲。
 Button/Tooltip/BeltLinking=将一条100发弹链与你当前的弹链连接起来。每升一级也会增加最大弹药。<n/>1级 - 200回合，施法时间<n/>3.5秒 2级 - 300回合，施法时间<n/>2.5秒 3级 - 400回合，施法时间1.5秒
@@ -827,7 +827,7 @@ Button/Tooltip/CallForFirePL=通过无线电通知FDC，调整射击到目标区
 Button/Tooltip/CallforCAS=要求近距空中支援系统向目标区域发射导弹，造成约18,000点伤害。<n/><n/><c val="FF0000">爆炸物伤害盟友。</c>
 Button/Tooltip/Camouflage=伪装，短时间隐形，移动速度减少10%。<n/>等级1 - 5<n/>等级 等级2 - 6等级<n/>等级3 - 7等级<n/>等级4 - 8秒<n/><n/><c val="C0C0C0">攻击会暴露自己。</c>
 Button/Tooltip/Casualty=一个阵亡的士兵。把他送去医疗后送或急救。
-Button/Tooltip/CavalryScout=MOS 19D（骑兵侦察兵）角色：步枪兵<n/>骑兵侦察兵在步兵营中负责侦察，提供监视和狙击/神射手支援。<n/>能力：<n/>-士兵技能<n/>-射击<n/>-破片手榴<n/>弹-侦察技能
+Button/Tooltip/CavalryScout=MOS 19D（游骑兵）角色：步枪兵<n/>游骑兵在步兵营中负责侦察，提供监视和狙击/神射手支援。<n/>能力：<n/>-士兵技能<n/>-射击<n/>-破片手榴弹<n/>-侦察技能
 Button/Tooltip/Charge2=以高速运行3秒。在3级力量下，在此期间提升步枪托间歇。
 Button/Tooltip/Charger=快速近战生物。可以变身成毒虫。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
 Button/Tooltip/Claymore=在60度方向锥形内造成400点伤害。
@@ -851,7 +851,7 @@ Button/Tooltip/Creeper=快速近战生物。可以变身成毒虫。<n/><n/><c v
 Button/Tooltip/CryoRounds=冰冻弹药会冻结目标并妨碍移动。<n/><n/>降低目标移动速度25%。
 Button/Tooltip/CryoRoundsTarget=冰冻弹药会冻结目标并妨碍移动。<n/><n/>降低目标移动速度15%。
 Button/Tooltip/Cursed=快速近战生物。可以变身成毒虫。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
-Button/Tooltip/Cyborg=军种：11B（步兵） 职责：自动步枪兵<n/>自动步枪兵通过机枪的战术使用提供火力支援。AR是小队的重要组成部分，为小队提供火力基础，让小队有足够的机动空间。能力：<n/>-士兵技能<n/>-射击<n/>-压制火<n/>力-联结
+Button/Tooltip/Cyborg=军种：11B（步兵） 职责：机枪兵<n/>机枪兵通过机枪的战术使用提供火力支援。AR是小队的重要组成部分，为小队提供火力基础，让小队有足够的机动空间。能力：<n/>-士兵技能<n/>-射击<n/>-压制火<n/>力-联结
 Button/Tooltip/CycloneMissiles2=向目标区域发射一连串火箭弹，每枚造成100点伤害。<n/><n/><c val="FF0000">爆炸物伤害盟友。</c>
 Button/Tooltip/DURounds=带有贫铀核心的特殊弹药，设计用来穿透重型装甲。<n/><n/><c val="FF8000"> 增加伤害 <d ref="Behavior,DURounds,Modification[0].DamageDealtFraction[Ranged] * 100" precision="2"/>%，对装甲伤害<d ref="Behavior,DURounds,Modification[0].DamageDealtAttributeMultiplier[Armored] * 100" precision="2"/>%。</c><n/>
 Button/Tooltip/Darreus=快速近战生物。可以变身成毒虫。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
@@ -884,7 +884,7 @@ Button/Tooltip/FiremodeBurst=在点射和半自动之间切换射击模式。
 Button/Tooltip/FiremodeBurst2=在点射和半自动之间切换射击模式。
 Button/Tooltip/FiremodeSemi=在点射和半自动之间切换射击模式。
 Button/Tooltip/FiremodeSemi2=在点射和半自动之间切换射击模式。
-Button/Tooltip/FirstAidKit=30秒内回复250点生命。由医护人员施放时，额外回复75点生命。<n/><c val="FF8000">治愈轻微疾病。</c>
+Button/Tooltip/FirstAidKit=30秒内回复250点生命。由医护兵施放时，额外回复75点生命。<n/><c val="FF8000">治愈轻微疾病。</c>
 Button/Tooltip/FlareGun=向目标点发射照明弹，提供视野。<n/><n/>在目标点上空发射45秒的照明弹，消除所有玩家的战争迷雾 <d ref="Unit,FlareGunFlare,Sight"/> 半径。检测内部的隐形单元 <d ref="Behavior,LightFilter,Modification.Detect"/> 半径。减缓内部敌人 <d ref="Effect,FlareGunSearchArea,AreaArray[0].Radius"/> 半径由 <d ref="-Behavior,FlareGunSlow,Modification.MoveSpeedMultiplier*100+100"/>%.<n/><n/><c val="FF0000">敌人还能通过照明获得视野。</c><n/>
 Button/Tooltip/FlareGun2=向目标点发射照明弹，提供视野。<n/><n/>在目标点上空发射45秒的照明弹，消除所有玩家的战争迷雾 <d ref="Unit,FlareGunFlare,Sight"/> 半径。检测内部的隐形单元 <d ref="Behavior,LightFilter,Modification.Detect"/> 半径。减缓内部敌人 <d ref="Effect,FlareGunSearchArea,AreaArray[0].Radius"/> 半径由 <d ref="-Behavior,FlareGunSlow,Modification.MoveSpeedMultiplier*100+100"/>%.<n/><n/><c val="FF0000">敌人还能通过照明获得视野。</c><n/>
 Button/Tooltip/FlareGunFlare=向目标点发射地面照明弹，暴露区域并提供持续4分钟的光源。
@@ -900,7 +900,7 @@ Button/Tooltip/FuelDischarge=向目标喷射纯净、预点燃的燃料，形成
 Button/Tooltip/FuelSynthesizer=将能量转化为燃料。<n/><n/>在使用时添加<d ref="Effect,FuelSynthesizer,Resources[Terrazine]"/>燃料。
 Button/Tooltip/Gargantuan=快速近战生物。可以变身成毒虫。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
 Button/Tooltip/Gargoyle=
-Button/Tooltip/GhostHero=MOS：11B（步兵） 角色：步枪兵<n/>步枪兵是战场上的多面手。他的职责涵盖从简单的安保到基础侦察。能力：<n/>-士兵技能<n/>-射击<n/>-破片手榴<n/>弹-步枪手技能
+Button/Tooltip/GhostHero=MOS：11B（步兵） 角色：步枪兵<n/>步枪兵是战场上的多面手。他的职责涵盖从简单的安保到基础侦察。能力：<n/>-士兵技能<n/>-射击<n/>-破片手榴弹<n/>-步枪手技能
 Button/Tooltip/GhostMini=MOS：11B（步兵） 角色：步枪兵<n/>步枪兵是战场上的多面手。
 Button/Tooltip/GhostSkills=培养幽灵的专属职业技能。每一关都会改善隐形时间延迟。<n/>1 - 7级延迟。学习动作传感器和双筒望远镜。<n/>等级2至6秒延迟。学会了信号枪和野外摄像机。<n/>3级到5秒延迟。学习光滤镜和激光指示器。<n/>4级到4级延迟。学习ISR。<n/>等级5 - 3秒延迟。学习离子炮。
 Button/Tooltip/Glutton=被感染的地球人造成中等伤害。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
@@ -947,8 +947,8 @@ Button/Tooltip/IonCannon=指挥轨道卫星向目标位置发射离子炮。<n/>
 Button/Tooltip/IonCannon2=指挥轨道卫星向目标位置发射离子炮。<n/><n/><c val="FF8000">5秒内造成9,000点伤害。</c><n/><n/><c val="FF0000">离子炮可以杀死队友。</c>
 Button/Tooltip/JAG108Missile=向目标发射联合空对地导弹。这些导弹是多年研究的成果，利用雷达和红外追踪传感器的组合，极其高效地将致命的穿甲爆炸弹头投射到目标。可选的激光制导系统允许精准打击，使打击更具毁灭性。<n/><n/>以<c val="00FF00">目标点/单位发射导弹，该目标点/单位</c>爆炸，<c val="00FF00">高击</c>中伤害。可以追踪<c val="00FF00">属性：Massive/Mechanical</c>，或者带有<c val="00FF00">Laser Designator负面</c>效果的单位。造成伤害 <c val="FF0000">取决于目标</c>，<c val="FF0000">对所有玩家造成</c>。<n/><n/>点 -> <d ref="Effect,JAG108Damage2,Amount"/>-<d ref="Effect,JAG108Damage2,Amount+Effect,JAG108Damage2,Random"/> in <d ref="Effect,JAG108Damage2,AreaArray[0].Radius"/> （<d ref="Effect,JAG108Damage2,AreaArray[0].Fraction*100"/>%）， <d ref="Effect,JAG108Damage2,AreaArray[1].Radius"/> （<d ref="Effect,JAG108Damage2,AreaArray[1].Fraction*100"/>%）， <d ref="Effect,JAG108Damage2,AreaArray[2].Radius"/> （<d ref="Effect,JAG108Damage2,AreaArray[2].Fraction*100"/>%）<n/>单位 -> <d ref="Effect,JAG108Damage,Amount"/>-<d ref="Effect,JAG108Damage,Amount+Effect,JAG108Damage,Random"/>，<d ref="Effect,JAG108Damage,AreaArray[0].Radius"/> （<d ref="Effect,JAG108Damage,AreaArray[0].Fraction*100"/>%），<d ref="Effect,JAG108Damage,AreaArray[1].Radius"/> （<d ref="Effect,JAG108Damage,AreaArray[1].Fraction*100"/>%）<n/>，激光指示器减益 -> <d ref="Effect,JAG108Damage3,Amount"/>-<d ref="Effect,JAG108Damage3,Amount+Effect,JAG108Damage3,Random"/><d ref="Effect,JAG108Damage3,AreaArray[0].Radius"/> （<d ref="Effect,JAG108Damage3,AreaArray[0].Fraction*100"/>%），<d ref="Effect,JAG108Damage3,AreaArray[1].Radius"/> （<d ref="Effect,JAG108Damage3,AreaArray[1].Fraction*100"/>%）<n/><n/><c val="FF0000">此能力容易被误伤，使用时须谨慎。</c>
 Button/Tooltip/JavelinGunner=MOS：11B（步兵） 角色：步枪兵<n/>步枪兵是战场上的多面手。
-Button/Tooltip/JavelinGunner2=军种：11B（步兵） 职责：标枪手<n/>标枪射手在排内被指定，并接受过标枪专用训练。技能：<n/>-士兵技能<n/>-标枪技能<n/>-反坦克火箭<n/>-高爆火箭<n/>
-Button/Tooltip/JavelinSkills=锻炼你的标枪技巧。<n/>每升一级，减少火箭冷却时间、魔力消耗和背爆范围。<n/>1级：提升高爆火箭范围伤害，解锁烟雾弹，解锁缴械技能。<n/>等级2：提升AT火箭速度，解锁“放置爆炸装置”。<n/>3级：解锁能量发生器（能量回复提升50%）4<n/>级：解锁麻痹陷阱、大剑。
+Button/Tooltip/JavelinGunner2=军种：11B（步兵） 职责：爆破手<n/>爆破手在排内被指定，并接受过爆破专用训练。技能：<n/>-士兵技能<n/>-爆破技能<n/>-反坦克火箭<n/>-高爆火箭<n/>
+Button/Tooltip/JavelinSkills=锻炼你的爆破技巧。<n/>每升一级，减少火箭冷却时间、魔力消耗和背爆范围。<n/>1级：提升高爆火箭范围伤害，解锁烟雾弹，解锁缴械技能。<n/>等级2：提升AT火箭速度，解锁“放置爆炸装置”。<n/>3级：解锁能量发生器（能量回复提升50%）4<n/>级：解锁麻痹陷阱、大剑。
 Button/Tooltip/JointFiresObserver=联合火力观察员课程（JFOC）教授学生指挥近距离空中支援（CAS）和轨道火力支援（OFS）。每一关都会提升轨道打击。<n/><n/>第一级——轨道打击<n/>第二级——轨道卫星侦察（OSR）<n/> 第三级——激光指示器<n/>第四级——攻击武器小组<n/>第五级——呼叫近距离空中支援
 Button/Tooltip/Jump=跳转到目标位置。<n/><n/>不能跳上悬崖。<c val="FF0000">跳得太高可能会受伤。</c>
 Button/Tooltip/KEC=<c val="C0C0C0">动能电容器</c><n/>这是一种广泛使用且昂贵的工业元件，用于在比动力积分器更大规模地产生能量。
@@ -957,21 +957,21 @@ Button/Tooltip/KineticIntegrator=利用动能运动产生能量，为你的战�
 Button/Tooltip/Krill=
 Button/Tooltip/LLDR=轻型激光指示测距仪是一种特殊设备，仅由合格的火力支援专家或其他受过指定培训人员使用。它配备了带有特定目标频率的特殊激光指示器，用于与飞机协调。<n/><n/>使用时呼叫近距支援，在爆炸震中造成约18,000点伤害。<n/><n/><c val="FF0000">爆炸物会杀死盟友。</c>
 Button/Tooltip/LMTV=轻型中型战术车辆。
-Button/Tooltip/LNAutomaticRifleman=本地国家：自动步枪手<n/>来自当地武装部队的重炮手。装备重机枪后，他能对敌人造成高伤害。
+Button/Tooltip/LNAutomaticRifleman=本地国家：机枪兵<n/>来自当地武装部队的重炮手。装备重机枪后，他能对敌人造成高伤害。
 Button/Tooltip/LNCombatEngineer=本地国家：战斗工程师<n/>来自当地武装部队的熟练现场技术员。他只装备一把霰弹枪，伤害远不高，但能建造防御工事来抵挡亡灵。
-Button/Tooltip/LNJavelinGunner=本地全国：标枪手<n/>一名装备本地武装部队火箭弹的士兵。他配备标准配发的突击步枪，训练有限，依靠强力火箭来控制不死族。
-Button/Tooltip/LNParent=本地国家：标枪手<n/>本地武装部队的普通士兵。他配备了标准配发的突击步枪，不得不依靠自己的经验和训练来在不死族中生存。
+Button/Tooltip/LNJavelinGunner=本地全国：爆破手<n/>一名装备本地武装部队火箭弹的士兵。他配备标准配发的突击步枪，训练有限，依靠强力火箭来控制不死族。
+Button/Tooltip/LNParent=本地国家：爆破手<n/>本地武装部队的普通士兵。他配备了标准配发的突击步枪，不得不依靠自己的经验和训练来在不死族中生存。
 Button/Tooltip/LNRifleman=本地国民：步枪兵<n/>当地武装部队的普通士兵。他配备了标准配发的突击步枪，不得不依靠自己的经验和训练来在不死族中生存。
 Button/Tooltip/LNSquadDesignatedMarksman=本地国家：小队指定神射手<n/>来自当地武装部队的高度熟练神射手。他配备了一把高速远程步枪，已成为远距离猎杀亡灵的高手。
 Button/Tooltip/Lacerti=巨大的突击兽，体型和力量都远超Ultralisk。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c><n/>
 Button/Tooltip/LaserDesignatorCAV=揭示目标单位，并在45秒内减少其护甲5点。
 Button/Tooltip/LaserDesignatorPL=揭示目标单位，并在45秒内减少其护甲5点。
-Button/Tooltip/Leadership=领导能力对于吸引和管理地方国民士兵至关重要。每个级别都会提高任何时候能出场的本地选手数量，同时也让SFAAT能够培养更专业的LN。<n/>1级——允许LN集结，并新增1名LN自动步枪手和1名LN标枪手，并支持其训练<n/>;2级——增加1名LN自动步枪手和1名LN标枪手<n/>;3级——增加1名LN自动步枪手和1名LN战斗工程师，并支持其训练<n/>;4级——增加1名LN自动步枪手和1名LN战斗工程师
+Button/Tooltip/Leadership=领导能力对于吸引和管理地方国民士兵至关重要。每个级别都会提高任何时候能出场的本地选手数量，同时也让喷火兵能够培养更专业的LN。<n/>1级——允许LN集结，并新增1名LN机枪兵和1名LN爆破手，并支持其训练<n/>;2级——增加1名LN机枪兵和1名LN爆破手<n/>;3级——增加1名LN机枪兵和1名LN战斗工程师，并支持其训练<n/>;4级——增加1名LN机枪兵和1名LN战斗工程师
 Button/Tooltip/LeadershipSkills=随着等级提升领导光环，提升伤害、移动速度和换弹时间。<n/><n/>1级——5%伤害，0.02毫秒，10%换弹时间。解锁望远镜。<n/>2级——8%伤害，0.035毫秒，15%换弹时间。解锁野战援助。<n/>3级——11%伤害，0.05毫秒，20%换弹时间。解锁激光指示器。<n/>4级——15%伤害，0.065毫秒，25%换弹时间。解锁“火焰”和“专注”。
 Button/Tooltip/Leaper=快速近战生物。可以变身成毒虫。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
 Button/Tooltip/LearnAbilities=学习并提升能力。
-Button/Tooltip/LearnAugmentation=强化包含一些能力，使战斗医护人员能够增强小队以及自身的战斗能力。每升一级，机械技能提升1。每个能力也有50%的概率对你自身生效。<n/>第一级：合成<n/>代谢性能增强 第二级：认知增强<n/>第三级：止痛<n/>药 第四级：提升合成代谢性能<n/>第五级：提升认知增强和止痛药
-Button/Tooltip/LearnCyborgStrength=强化包含一些能力，使战斗医护人员能够增强小队以及自身的战斗能力。每升一级，机械技能提升1。<n/>第一级：合成<n/>代谢性能增强 第二级：认知增强<n/>第三级：止痛<n/>药 第四级：提升合成代谢性能<n/>第五级：提升认知增强和止痛药
+Button/Tooltip/LearnAugmentation=强化包含一些能力，使战场医护兵能够增强小队以及自身的战斗能力。每升一级，机械技能提升1。每个能力也有50%的概率对你自身生效。<n/>第一级：合成<n/>代谢性能增强 第二级：认知增强<n/>第三级：止痛<n/>药 第四级：提升合成代谢性能<n/>第五级：提升认知增强和止痛药
+Button/Tooltip/LearnCyborgStrength=强化包含一些能力，使战场医护兵能够增强小队以及自身的战斗能力。每升一级，机械技能提升1。<n/>第一级：合成<n/>代谢性能增强 第二级：认知增强<n/>第三级：止痛<n/>药 第四级：提升合成代谢性能<n/>第五级：提升认知增强和止痛药
 Button/Tooltip/LearnFirstAid=急救为治疗伤员提供了多种技能。每升一级，机械技能提升1。<n/>第一级：输血<n/>第二级：纳米注射<n/>第三级：改良输血<n/>第四级：改进纳米注射
 Button/Tooltip/LearnFragGrenade=向目标点投掷破片手榴弹。<n/>伤害：400、600、800、1100<n/>能量消耗：105、95、85、70<n/>冷却：30、25、20、15<n/><n/><c val="FF0000">爆炸物伤害队友。</c>
 Button/Tooltip/LearnFuelDischarge=向目标点投掷破片手榴弹。<n/>伤害：400、600、800、1100<n/>能量消耗：105、95、85、70<n/>冷却：30、25、20、15<n/><n/><c val="FF0000">爆炸物伤害队友。</c>
@@ -992,7 +992,7 @@ Button/Tooltip/Livid=快速近战生物。可以变身成毒虫。<n/><n/><c val
 Button/Tooltip/M135Minigun=M135迷你机枪凭借多管复合材料旋转枪管和先进的自供能主动冷却系统，提供了惊人的射速。<n/><n/><c val="FF8000">机枪</c><n/>额外提供<c val="00FF00"><d ref="Behavior,M135Minigun,Modification.AttackSpeedMultiplier-1*100"/>% 攻击速度</c>，<c val="00FF00"><d ref="Effect,MachinegunCPMultishot2,PeriodCount+1"/> 次攻击</c>，并将点射率提升为<c val="FF0000"><d ref="Behavior,MinigunBurstPause,Duration" precision="3"/>秒下降</c>，每<c val="00FF00"><d ref="Behavior,M135Minigun,Period" precision="3"/>秒</c>。导致损失<c val="FF0000"><d ref="1-Behavior,M135Minigun,Modification.MoveSpeedMultiplier*100"/>%移动速度</c>。
 Button/Tooltip/M1Abrams=MRAP-全地形车。
 Button/Tooltip/M1SentryGun=自动防守高火力阵地。需要弹药补给。
-Button/Tooltip/M1SentryGunLN=布置一个自动防御结构。<n/><n/>在目标地点建造一门M1哨兵炮。当它装配枪械时，哨兵会自动攻击敌人，同时消除战争迷雾，并显示15半径内的隐形单位。M1 以每弹匣 200 发的速度攻击弹药，并通过给其弹匣或弹药箱物品进行装填。不是设计来承受伤害的。轻骑兵除了自动配备的中机枪坐骑外，几乎没有其他资源。每位 LN 战斗工兵在任何时刻最多只能维持 1 辆 Barricade 或 M1 哨兵。<n/><n/><c val="00FF00">最有效者被留在前线后方提供火力支援。<n/>装填时未用尽的弹匣弹药有机会被退还。<n/>LN战斗工兵作为一个团队行动，所以只有布置的总人数。</c><n/><c val="FF0000">如果LN战斗工程师不足以维持它，它就会阵亡。</c>
+Button/Tooltip/M1SentryGunLN=布置一个自动防御结构。<n/><n/>在目标地点建造一门M1哨兵炮。当它装配枪械时，哨兵会自动攻击敌人，同时消除战争迷雾，并显示15半径内的隐形单位。M1 以每弹匣 200 发的速度攻击弹药，并通过给其弹匣或弹药箱物品进行装填。不是设计来承受伤害的。轻骑兵除了自动配备的中机枪坐骑外，几乎没有其他资源。每位 LN 战场工程师在任何时刻最多只能维持 1 辆 Barricade 或 M1 哨兵。<n/><n/><c val="00FF00">最有效者被留在前线后方提供火力支援。<n/>装填时未用尽的弹匣弹药有机会被退还。<n/>LN战场工程师作为一个团队行动，所以只有布置的总人数。</c><n/><c val="FF0000">如果LN战斗工程师不足以维持它，它就会阵亡。</c>
 Button/Tooltip/M241MMG=M241中型机枪于2041年装备，以替代老化的M240L。大型实心枪管比标准机枪提供更快的弹射速度和射速，但会增加额外8磅的重量。<n/><n/><c val="FF8000">机枪</c><n/>提供额外的<c val="00FF00"><d ref="Behavior,M241MMG,Modification.AttackSpeedMultiplier-1*100"/>% 攻击速度</c>，<c val="00FF00"><d ref="Behavior,M241MMG,Modification.DamageDealtFraction[Ranged]*100"/>% 伤害（远程）和</c><c val="00FF00"><d ref="Behavior,M241MMG,Modification.WeaponRange"/> range</c>。导致损失<c val="FF0000"> <d ref="1-Behavior,M241MMG,Modification.MoveSpeedMultiplier*100"/>%移动速度</c>。
 Button/Tooltip/M2BradleyIFV=MRAP-全地形车。
 Button/Tooltip/M41SAW=M41 SAW是标准配发SAW的优良型号。它几乎完全由Arcadium制成，其耐用性重量比优于标准金属和塑料。这使得M41拥有与标准版相同的制动力，同时更轻且冷却更快。<n/><n/><c val="FF8000">机枪</c><n/>提供额外的 <c val="00FF00"><d ref="Behavior,M41SAW,Modification.MoveSpeedBonus" precision="4"/>，</c>并将突发速度提升到 <c val="FF0000"><d ref="Behavior,M41SAWBurstPause,Duration" precision="3"/>秒</c>，每<c val="00FF00"><d ref="Behavior,M41SAW,Period" precision="3"/>秒</c>。如果用户已经拥有更强的爆发，则会给出 <c val="00FF00"><d ref="Behavior,M41SAW2,Modification.AttackSpeedMultiplier-1*100"/>% 攻击速度的提升</c>。
@@ -1080,7 +1080,7 @@ Button/Tooltip/SmokeGrenadeLN=向某个区域投掷手榴弹，减缓单位速�
 Button/Tooltip/Sniper=MOS：11B（步兵） 角色：步枪兵<n/>步枪兵是战场上的多面手。
 Button/Tooltip/Spitter=快速近战生物。可以变身成毒虫。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
 Button/Tooltip/Sprint=开关冲刺。冲刺会在最长8秒内提升1个移动速度，但持续时间会慢慢消耗。在不冲刺的情况下恢复时间可达15秒。<n/><n/><c val="C0C0C0">“Double time！”</c>
-Button/Tooltip/SquadDesignatedMarksman=MOS 11B（步兵）角色：班组指定射手<n/>SDM是精挑细选、射击表现优异的士兵。他们通常配发专用光学设备或远程步枪以进行监视。<n/>能力：<n/>-士兵技能<n/>-射击<n/>-速射<n/>-神射手技能<n/>-单分子线
+Button/Tooltip/SquadDesignatedMarksman=MOS 11B（步兵）角色：班组指定射手<n/>SDM是精挑细选、射击表现优异的士兵。他们通常配发专用光学设备或远程步枪以进行监视。<n/>能力：<n/>-士兵技能<n/>-射击<n/>-速射<n/>-神射手技能<n/>-纤维弹
 Button/Tooltip/SquadLeader=MOS：11B（步兵） 角色：步枪兵<n/>步枪兵是战场上的多面手。
 Button/Tooltip/StalkerZombie=快速近战生物。可以变身成毒虫。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
 Button/Tooltip/Stealth=每关都能提升隐形能力。隐形时，在6/10/14距离下，对机械人前方拥有75/110/150度的探测弧，视距提升1/2/3。<n/>1 - 隐<n/>形 2 - 允许在隐<n/>形状态下攻击 3 - 提升隐形能量消耗
@@ -1095,7 +1095,7 @@ Button/Tooltip/SuppressiveFireOff=停止压制火焰和消耗能量。
 Button/Tooltip/Swollen=快速近战生物。可以变身成毒虫。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
 Button/Tooltip/Tarantula=快速近战生物。可以变身成毒虫。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
 Button/Tooltip/TemplateMOS=MOS：11B（步兵） 角色：步枪兵<n/>步枪兵是战场上的多面手。他的职责涵盖从简单的安保到基础侦察。能力：<n/>-士兵技能<n/>-射击<n/>-破片手榴<n/>弹-步枪手技能
-Button/Tooltip/Training=训练下属地方国民士兵是SFAAT的重要技能。下属不仅更精准地服从命令，还会成为更有战斗力的战斗者。每一级都会增加一名额外的下属，同时提升他们的能力。<n/>等级1 - 1 下属，提升他们的伤害、攻击速度、弹匣容量和换弹时间<n/>;等级2 - 2 下属，获得基础技能<n/>;等级3 - 3 下属，提升射程、生命、弹匣容量、移动速度和伤害<n/>;等级4 - 4 下属获得高级技能
+Button/Tooltip/Training=训练下属地方国民士兵是喷火兵的重要技能。下属不仅更精准地服从命令，还会成为更有战斗力的战斗者。每一级都会增加一名额外的下属，同时提升他们的能力。<n/>等级1 - 1 下属，提升他们的伤害、攻击速度、弹匣容量和换弹时间<n/>;等级2 - 2 下属，获得基础技能<n/>;等级3 - 3 下属，提升射程、生命、弹匣容量、移动速度和伤害<n/>;等级4 - 4 下属获得高级技能
 Button/Tooltip/Turned=被感染的地球人造成中等伤害。<n/><n/><c val="FFFF8A">能攻击地面单位。</c>
 Button/Tooltip/USMCR=美国海军陆战队步枪（MCR）是美国海军陆战队的标准配发武器。它几乎没有后坐力，能够实现更高的射速。<n/><n/><c val="FF8000">攻击速度提升40%。</c>
 Button/Tooltip/Umbra=渗透小队。可以使用狙击和隐形技能。还可以召唤战术核弹。<n/><n/><c val="#ColorAttackInfo">可以攻击地面和空中单位。</c>
@@ -1111,10 +1111,10 @@ DOCSTR_0000=插入文本
 Disarm=
 DismissRecent=不能解散刚训练过的单位。
 DocInfo/Author=illidan92/composure #200
-DocInfo/DescLong=这是目前由一家 GIT at https://github.com/DrSuperGood/SC2-UA3 维护的《亡灵突袭》僵尸生存游戏的第三部作品。运用团队合作和创造力完成任务，斩杀亡灵。<n/><n/>美国官方社区在......<n/>battlenet://starcraft/group/1/235887
+DocInfo/DescLong=ua3
 DocInfo/DescShort=2, 5, 12
-DocInfo/HowToPlayAdvanced00=如果你死了，战斗医护可以救活你。
-DocInfo/HowToPlayAdvanced01=如果所有战斗医护人员都死了，游戏中会在特定阶段出现复活和增援。
+DocInfo/HowToPlayAdvanced00=如果你死了，战场医护可以救活你。
+DocInfo/HowToPlayAdvanced01=如果所有战场医护兵都死了，游戏中会在特定阶段出现复活和增援。
 DocInfo/HowToPlayAdvanced02=使用屏幕底部靠近单位头像的按钮。非常有用的有“tl”，可以ping你的队友，还有“sa”来存档。
 DocInfo/HowToPlayAdvanced03=额外技能位于“附加动作”命令卡（快捷键Z）中。记住快捷键！比如：ZA 来解卡，ZT 用来冲刺。
 DocInfo/HowToPlayAdvanced04=使用“-import ua3 [银行签名]”命令导入你的进度！如需更多信息，游戏过程中输入“-help import”。
@@ -1131,7 +1131,7 @@ DocInfo/PatchNote005= - 步枪手技能等级4现在用MGL取代了破片手榴�
 DocInfo/PatchNote006= - 修复了 M92 Torrent 工具提示
 DocInfo/PatchNote007= - 修复错误
 DocInfo/PatchNote008= - 序章任务更新
-DocInfo/PatchNote009= - 提升SFAAT领导力
+DocInfo/PatchNote009= - 提升喷火兵领导力
 DocInfo/PatchNote010= - 改进了CE和Javelin Gunner LN型
 DocInfo/PatchNote011= - 新增 SDM LN
 DocInfo/PatchNote012= - 修复了Sanies任务的漏洞
@@ -1172,7 +1172,7 @@ DocInfo/PatchNote046= - 赛博格的力量每级提升体能12点，原为10
 DocInfo/PatchNote047= - 在播放列表中添加了更多来自《HOTS》的音乐
 DocInfo/PatchNote048= - 按下 esc 键现在将关闭对话
 DocInfo/PatchNote049= - 新的序章任务
-DocInfo/PatchNote050= - CE、标枪手和FSS现在都拥有与战斗医护兵相同的射击技能
+DocInfo/PatchNote050= - CE、爆破手和FSS现在都拥有与战场医护兵相同的射击技能
 DocInfo/PatchNote051= - 士兵技能现在每升一级会将这三项技能提升2点，原为1点
 DocInfo/PatchNote052= - 更新了许多奖章要求，并修复了部分奖章未颁发的漏洞
 DocInfo/PatchNote053= - 新增奖章
@@ -1189,7 +1189,7 @@ DocInfo/PatchNote063= - 黑暗现在在第二章成为任务
 DocInfo/PatchNote064= - 爆发和1生命有更多1级生成
 DocInfo/PatchNote065= - 许多调整
 DocInfo/PatchNote066= - 更新了EC和背包系列颜色
-DocInfo/PatchNote067= - SFAAT 调整
+DocInfo/PatchNote067= - 喷火兵 调整
 DocInfo/PatchNote068= - Valor的最终任务更容易
 DocInfo/PatchNote069= - 修复塔利姆平民的漏洞
 DocInfo/PatchNote070= - 赛博格
@@ -1217,7 +1217,7 @@ DocInfo/PatchNote091= - 削弱突击队员的攻击力、生命值和攻击速�
 DocInfo/PatchNote092= - 熊爪不再需要1点生命修正值
 DocInfo/PatchNote093= - Unburied 现在具备敏锐感应（探测器）
 DocInfo/PatchNote094= - 专注射击要求更改为士兵技能4和射击2
-DocInfo/PatchNote095= - 自动步枪手的连射能力随着士兵技能达到2级而提升
+DocInfo/PatchNote095= - 机枪兵的连射能力随着士兵技能达到2级而提升
 DocInfo/PatchNote096= - 3级士兵技能现提升俯卧能力
 DocInfo/PatchNote097= - 防御生物共振器时获得的经验奖励增加
 DocInfo/PatchNote098= - 米涅瓦和阿瑞斯有了新模型
@@ -1277,14 +1277,14 @@ DocInfo/PatchNote151= - 略有改进的重子充电和燃料排放
 DocInfo/PatchNote152= - 相较装甲型增强了凝固汽油弹和燃料释放伤害
 DocInfo/PatchNote153= - 新疾病
 DocInfo/PatchNote154= - 新增了表现优异的小额经验奖励
-DocInfo/PatchNote155= - 修复了战斗医护人员使用任何物品时会自我治疗的漏洞
+DocInfo/PatchNote155= - 修复了战场医护兵使用任何物品时会自我治疗的漏洞
 DocInfo/PatchNote156= - 火警呼叫的最低间隔从0.4缩短至0.2
 DocInfo/PatchNote157= - 让生物共振器任务的刷新更为渐进
 DocInfo/PatchNote158= - SITREP中的疾病图像现在针对疾病进行了定制
 DocInfo/PatchNote159= - 改进的连射射击
 DocInfo/PatchNote160= - 改良版止痛药
 DocInfo/PatchNote161= - 更改了发电机的可选目标
-DocInfo/PatchNote162= - 新增战斗医护模型
+DocInfo/PatchNote162= - 新增战场医护模型
 DocInfo/PatchNote163= - 无法再添加 AI 玩家
 DocInfo/PatchNote164= - 修复了 AI 搜索中的错误
 DocInfo/PatchNote165= - 修复了模式修饰符经验加成未应用于常规游戏模式的漏洞
@@ -1293,7 +1293,7 @@ DocInfo/PatchNote167= - 时间停止效应在死亡后持续存在
 DocInfo/PatchNote168= - 呼叫消防将驱散RA
 DocInfo/PatchNote169= - 非标准游戏模式的经验值修正
 DocInfo/PatchNote170= - 降低跳跃者的基础伤害
-DocInfo/PatchNote171= - 英雄自动选择会选择战斗医护（如果有战斗医护人员）
+DocInfo/PatchNote171= - 英雄自动选择会选择战场医护（如果有战场医护兵）
 DocInfo/PatchNote172= - 如果游戏暂停，“呼叫开火”也会暂停
 DocInfo/PatchNote173= - ISR现在有机会定位地图上的每个RA
 DocInfo/PatchNote174= - 烟雾弹会降低视野和射程
@@ -1316,9 +1316,9 @@ DocInfo/PatchNote190= - 联合国对话框中的初始贴花不再是美国国�
 DocInfo/PatchNote191= - 改进了烟雾弹的减速效果
 DocInfo/PatchNote192= - 喷溅者不再攻击EC
 DocInfo/PatchNote193= - 激光指示器现在显示信息并向目标发送信号
-DocInfo/PatchNote194= - LN自动步枪手在拥有燃烧弹时不再追击敌人
-DocInfo/PatchNote195= - 迷你枪音效现已支持LN自动步枪手的燃烧弹
-DocInfo/PatchNote196= - 修正SFAAT第三下属士兵的要求
+DocInfo/PatchNote194= - LN机枪兵在拥有燃烧弹时不再追击敌人
+DocInfo/PatchNote195= - 迷你枪音效现已支持LN机枪兵的燃烧弹
+DocInfo/PatchNote196= - 修正喷火兵第三下属士兵的要求
 DocInfo/PatchNote197= - 修复了 PMC 模式下警察 TCP 任务超时导致游戏无法继续的问题
 DocInfo/PatchNote198= - 更改了阿拉克纳西德和拉塞蒂冲锋时的击退效果
 DocInfo/PatchNote199= - 修复了巨兽、石像鬼、舔舐者/跳跃者/爬行者、蛛母与狼蛛、达勒斯、蛛蛛和卡库门的攻击动画
@@ -1338,7 +1338,7 @@ DocInfo/PatchNote212= - MGL可以击中所有地面单位，如卡库门和达�
 DocInfo/PatchNote213= - 地图周边的路径设计改进，包括城镇和河流。
 DocInfo/PatchNote214= - 把各种漂浮的小玩意儿放到地下。
 DocInfo/PatchNote215= - 修正了1.37/1.38中对更改带来的更多回归问题。
-DocInfo/PatchNote216= - 在LN限制下尝试招募时，SFAAT类会给出更为有用的错误。
+DocInfo/PatchNote216= - 在LN限制下尝试招募时，喷火兵类会给出更为有用的错误。
 DocInfo/PatchNote217= - 鹰眼SI效果变为+2射程和15点隐形探测。
 DocInfo/PatchNote218= - 各种可选目标的经验奖励进行了调整，使其更加一致。总金额未作更改。
 DocInfo/PatchNote219= - “摧毁达雷乌斯”可选目标，如果失败，根据达雷乌斯离开作战区时的损伤程度，会获得经验。
@@ -1364,14 +1364,14 @@ DocInfo/PatchNote238=- 玩家必须禁用“启用简单指令卡”功能，使
 DocInfo/PatchNote239=- KEC 任务物品应始终生成在可达的点。
 DocInfo/PatchNote240=- 跳跃者在进行长跳时应在空中停留更长时间。
 DocInfo/PatchNote241=- 恐怖导弹不再总是命中目标。
-DocInfo/PatchNote242=- 对SFAAT和LNs有重大变化。训练允许下属（不包括领导层），而领导层则能召集他们。
-DocInfo/PatchNote243=- LN现在根据SFAAT能力等级限制了特定数量和特定类型。
+DocInfo/PatchNote242=- 对喷火兵和LNs有重大变化。训练允许下属（不包括领导层），而领导层则能召集他们。
+DocInfo/PatchNote243=- LN现在根据喷火兵能力等级限制了特定数量和特定类型。
 DocInfo/PatchNote244=- 新的LN能力。
 DocInfo/PatchNote245=- 增加了对共享控制的更好支持。大多数技能在共享控制下不应再出现bug或破坏，控制权的丢失应该更少。
-DocInfo/PatchNote246=- 标枪射手AT和HE火箭冷却时间被增强，随技能等级获得额外减速效果。现在可以做到10秒高爆。
+DocInfo/PatchNote246=- 爆破手AT和HE火箭冷却时间被增强，随技能等级获得额外减速效果。现在可以做到10秒高爆。
 DocInfo/PatchNote247=- 重新设计了一些提示，使其更具实用性。
 DocInfo/PatchNote248=- 修复了章节转换的一些错误。
-DocInfo/PatchNote249=- 为骑兵侦察兵增加了信号枪能力（需侦察技能2级）。
+DocInfo/PatchNote249=- 为游骑兵增加了信号枪能力（需侦察技能2级）。
 DocInfo/PatchNote250=- 改进了部分提示。
 DocInfo/PatchNote251=- 任务道具不应再被击杀。
 DocInfo/PatchNote252=- BDS目标不应再与可选目标冲突。
@@ -1383,8 +1383,8 @@ DocInfo/PatchNote257=- 修复了迷雾干扰英勇黑暗的漏洞。
 DocInfo/PatchNote258=- 提升了许多提示的清晰度。
 DocInfo/PatchNote259=- 机枪机制进行了修订，因此帧数限制不再是问题。
 DocInfo/PatchNote260=- 修订了布拉德利防御任务，使其更具回报性且漏洞更少。
-DocInfo/PatchNote261=- SFAAT 轻骑士现在在招募时应该正确地应用冷却时间。
-DocInfo/PatchNote262=- SFAAT领导力为LNs带来更有效的自我保护。
+DocInfo/PatchNote261=- 喷火兵 轻骑士现在在招募时应该正确地应用冷却时间。
+DocInfo/PatchNote262=- 喷火兵领导力为LNs带来更有效的自我保护。
 DocInfo/PatchNote263=- 许多技能被设计成自动施放，而非使用复杂的行为或触发系统。
 DocInfo/PatchNote264=- 部分PMC任务已修复。
 DocInfo/PatchNote265=- 伤害机制已修订，防止部分伤害叠加，并增加了持续时间的随机性。
@@ -1397,7 +1397,7 @@ DocInfo/PatchNote271=- 调整了部分突击步枪武器的属性，使其更平
 DocInfo/PatchNote272=- 作为迁移过程的一部分，新增了一个存档系统。
 DocInfo/PatchNote273=- AWT的机制进行了修订。用机关包子伤害较低，但用火箭对巨大目标命中更重。
 DocInfo/PatchNote274=- 新增命令“-import ua3 [40 字符 HEX 签名]”，用于从旧存档系统导入银行。
-DocInfo/PatchNote275=- 战斗工兵现已可以重建被毁的哨兵炮。
+DocInfo/PatchNote275=- 战场工程师现已可以重建被毁的哨兵炮。
 DocInfo/PatchNote276=- 修复了TCP哨兵任务错误授予加成的错误。
 DocInfo/PatchNote277=- 修复了C1 PMC模式下捕获TCP任务无法获得的问题。
 DocInfo/PatchNote278=- 修复了C1中因哨兵损坏导致古斯兰撤离任务无法完成的问题。
@@ -1461,7 +1461,7 @@ DocInfo/PatchNote335=- 修正了不造成伤害的亡灵攻击
 DocInfo/PatchNote336=- 修复巨人行走动画 
 DocInfo/PatchNote337=- 修复了亡灵生命条。
 DocInfo/PatchNote338=- 英雄跳跃在某些情况下不会失效施放。
-DocInfo/PatchNote339=- 机械人和骑兵侦察兵的隐形能力正常运作。
+DocInfo/PatchNote339=- 机械人和游骑兵的隐形能力正常运作。
 DocInfo/PatchNote340=- 修正了英雄被击杀时弹匣掉落数量错误的问题。
 DocInfo/PatchNote341=- 任务目标现在将在第二章中击杀脱石机大口时显示为完成。
 DocInfo/PatchNote342=*补丁由RedCell5提供*
@@ -1619,19 +1619,19 @@ Effect/Name/ChargerChargeDieoff=充电器充电断电
 Effect/Name/ChargerChargeDieoffPeriod=充电器充电断电期
 Effect/Name/ChargerChargeSet=充电器充电套装
 Effect/Name/ChargerClaws=冲锋爪
-Effect/Name/ChooseAutomaticRifleman=选择自动步枪手
-Effect/Name/ChooseCavalryScout=选择骑兵侦察兵
+Effect/Name/ChooseAutomaticRifleman=选择机枪兵
+Effect/Name/ChooseCavalryScout=选择游骑兵
 Effect/Name/ChooseCombatEngineer=选择战斗工程师
-Effect/Name/ChooseCombatMedic=选择战斗医护人员
+Effect/Name/ChooseCombatMedic=选择战场医护兵
 Effect/Name/ChooseCyborg=选择赛博格
 Effect/Name/ChooseFSS=选择 FSS
 Effect/Name/ChooseFlamethrower=选择火焰喷射器
 Effect/Name/ChooseGhost=选择幽灵
-Effect/Name/ChooseJavelinGunner=选择标枪手
+Effect/Name/ChooseJavelinGunner=选择爆破手
 Effect/Name/ChoosePL=选择PL
 Effect/Name/ChooseRifleman=选择步枪兵
 Effect/Name/ChooseSDM=选择SDM
-Effect/Name/ChooseSFAAT=选择 SFAAT
+Effect/Name/Choose喷火兵=选择 喷火兵
 Effect/Name/ClawsDamage=爪子（伤害）
 Effect/Name/ClaymoreDamage=克莱莫尔伤害
 Effect/Name/ClaymorePlace=克莱莫尔广场
@@ -1659,14 +1659,14 @@ Effect/Name/ClusterRocketsShocker=集群火箭震撼
 Effect/Name/CogABSelf=Cog AB Self
 Effect/Name/CogSet=齿轮组
 Effect/Name/CognitiveApplyBehavior=认知应用行为
-Effect/Name/CombatEngineerLNLaunchSet=战斗工兵LN发射套装 
-Effect/Name/CombatEngineerLaunchSet=战斗工兵发射套装
-Effect/Name/CombatEngineerMiniLaunchSet=战斗工兵迷你发射套装
+Effect/Name/CombatEngineerLNLaunchSet=战场工程师LN发射套装 
+Effect/Name/CombatEngineerLaunchSet=战场工程师发射套装
+Effect/Name/CombatEngineerMiniLaunchSet=战场工程师迷你发射套装
 Effect/Name/CombatEngineerMiniShotgun=战斗工程师迷你霰弹枪
 Effect/Name/CombatEngineerMiniShotgun2=战斗工程师迷你霰弹枪
-Effect/Name/CombatEngineerShotgun=战斗工兵霰弹枪
-Effect/Name/CombatMedicBullet=战斗医护子弹
-Effect/Name/CombatMedicLaunchSet=战斗医护发射套装
+Effect/Name/CombatEngineerShotgun=战场工程师霰弹枪
+Effect/Name/CombatMedicBullet=战场医护子弹
+Effect/Name/CombatMedicLaunchSet=战场医护发射套装
 Effect/Name/CombatWalkerLaunchMissile=战斗步行机发射导弹
 Effect/Name/CombatWalkerMinigunsDamage=战斗步行机枪伤害
 Effect/Name/CommanderBullet=子弹指挥官
@@ -1719,10 +1719,10 @@ Effect/Name/EnergyCellAB=Energy Cell AB
 Effect/Name/EnergyCellSIPU=能量电池（SI PU）
 Effect/Name/EquipAmmoBackPack=装备弹药背包
 Effect/Name/EquipArrayPack=装备阵列包
-Effect/Name/EquipAutomaticRiflemanSet=装备自动步枪手套装
+Effect/Name/EquipAutomaticRiflemanSet=装备机枪兵套装
 Effect/Name/EquipBackPack=背包
 Effect/Name/EquipBinoculars=配备双筒望远镜
-Effect/Name/EquipCavalryScoutSet=装备骑兵侦察兵套装
+Effect/Name/EquipCavalryScoutSet=装备游骑兵套装
 Effect/Name/EquipCombatMedicSet=装备战斗医疗兵套装
 Effect/Name/EquipCommanderSet=装备指挥官套装
 Effect/Name/EquipCommsHeadset=佩戴通讯耳机
@@ -1736,8 +1736,8 @@ Effect/Name/EquipFlamethrowerLight=装备火焰喷射器灯
 Effect/Name/EquipFlamethrowerMask=佩戴火焰喷射面罩
 Effect/Name/EquipFlamethrowerSet=装备火焰喷射器套装
 Effect/Name/EquipGhostSet=装备幽灵套装
-Effect/Name/EquipJavelinGunnerLNSet=装备标枪手LN套装
-Effect/Name/EquipJavelinGunnerSet=装备标枪射手套装
+Effect/Name/EquipJavelinGunnerLNSet=装备爆破手LN套装
+Effect/Name/EquipJavelinGunnerSet=装备爆破手套装
 Effect/Name/EquipMachineGun=装备机枪
 Effect/Name/EquipMedicChemicals=装备医疗化学品
 Effect/Name/EquipMedicalScanVisor=装备医疗扫描护目镜
@@ -1748,7 +1748,7 @@ Effect/Name/EquipRifle=装备步枪
 Effect/Name/EquipRifleSet=装备步枪套装
 Effect/Name/EquipRiflemanSet=装备步枪手套装
 Effect/Name/EquipSDMSet=装备SDM套装
-Effect/Name/EquipSFAATSet=装备 SFAAT 套装
+Effect/Name/Equip喷火兵Set=装备 喷火兵 套装
 Effect/Name/EquipScoutVisor=装备侦察护目镜
 Effect/Name/EquipShield=装备护盾
 Effect/Name/EquipShotgun=装备霰弹枪
@@ -1907,7 +1907,7 @@ Effect/Name/IncendiaryRoundCost=燃烧弹费用
 Effect/Name/IncendiaryRoundImpact=燃烧弹冲击
 Effect/Name/IncendiaryRoundSA=燃烧弹 SA
 Effect/Name/IncendiarySet=燃烧装置
-Effect/Name/InfantryAutoRifle=步兵自动步枪
+Effect/Name/InfantryAutoRifle=机枪兵
 Effect/Name/InfantryRiflemanBullet=步兵步枪手子弹
 Effect/Name/InfantryRiflemanRifle=步兵步枪兵
 Effect/Name/InfectedBiteDeath=感染性咬伤死亡
@@ -1932,10 +1932,10 @@ Effect/Name/JAG108Switch=JAG 108 交换机
 Effect/Name/JGBackblastDamage=JG背爆伤害
 Effect/Name/JavGunnerBullet=Jav Gunner 子弹
 Effect/Name/JavGunnerRifle=Jav Gunner步枪
-Effect/Name/JavelinGunnerBullet=标枪手子弹
-Effect/Name/JavelinGunnerLNLaunchSet=标枪手LN发射套装
-Effect/Name/JavelinGunnerLaunchSet=标枪手发射套装
-Effect/Name/JavelinGunnerMiniLaunchSet=标枪手迷你发射套装
+Effect/Name/JavelinGunnerBullet=爆破手子弹
+Effect/Name/JavelinGunnerLNLaunchSet=爆破手LN发射套装
+Effect/Name/JavelinGunnerLaunchSet=爆破手发射套装
+Effect/Name/JavelinGunnerMiniLaunchSet=爆破手迷你发射套装
 Effect/Name/JumpBehav=跳跃行为
 Effect/Name/JumpDmg=跳跃伤害
 Effect/Name/JumpInjuryBehav=跳跃伤害行为
@@ -2154,8 +2154,8 @@ Effect/Name/SAMSitePlacement=地对空导弹阵地布置
 Effect/Name/SDMLNLaunchSet=SDM LN发射套装
 Effect/Name/SDMLaunchSet=SDM 启动集
 Effect/Name/SDMMiniLaunchSet=SDM Mini 启动套装
-Effect/Name/SFAATLaunchSet=SFAAT发射套装
-Effect/Name/SFAATShotgun=SFAAT 霰弹枪
+Effect/Name/喷火兵LaunchSet=喷火兵发射套装
+Effect/Name/喷火兵Shotgun=喷火兵 霰弹枪
 Effect/Name/SatchelChargePlace=Satchel充电站
 Effect/Name/SatchelExplosionDamage=背包爆炸损伤
 Effect/Name/SatchelExplosionDamageCE=包包爆炸损伤 CE
@@ -2172,7 +2172,7 @@ Effect/Name/ShieldAIOrderIgnis=Shield AI 命令 Ignis
 Effect/Name/ShieldAIOrderMini=Shield AI 订单迷你版
 Effect/Name/ShockerChainGun=震击链枪
 Effect/Name/ShockerChainGunLaunch=震动式链炮发射
-Effect/Name/ShotgunSFAATDamage=霰弹枪
+Effect/Name/Shotgun喷火兵Damage=霰弹枪
 Effect/Name/ShredderClaws=碎纸机之爪
 Effect/Name/SmokeGrenadeImpact=烟雾弹撞击
 Effect/Name/SmokeGrenadeLaunchMissile=烟雾弹发射导弹
@@ -2251,11 +2251,11 @@ Effect/Name/UmbraRifleDamage=暗影步枪伤害
 Effect/Name/UnburiedClaws=未埋之爪
 Effect/Name/UnequipAmmoBackPack=卸下弹药背包
 Effect/Name/UnequipArrayPack=卸载阵列包
-Effect/Name/UnequipAutomaticRiflemanSet=卸下自动步枪套装
+Effect/Name/UnequipAutomaticRiflemanSet=卸下机枪套装
 Effect/Name/UnequipBackPack=卸下背包
 Effect/Name/UnequipBinoculars=卸下望远镜
 Effect/Name/UnequipCavalryScoutSet=卸下骑兵侦察套装
-Effect/Name/UnequipCombatMedicSet=卸下战斗医护套装
+Effect/Name/UnequipCombatMedicSet=卸下战场医护套装
 Effect/Name/UnequipCommanderSet=卸下指挥官套装
 Effect/Name/UnequipCommsHeadset=卸下通讯耳机
 Effect/Name/UnequipCommsPack=卸下通讯包
@@ -2268,8 +2268,8 @@ Effect/Name/UnequipFlamethrowerLight=卸下火焰喷射灯
 Effect/Name/UnequipFlamethrowerMask=卸下火焰喷射器面罩
 Effect/Name/UnequipFlamethrowerSet=卸下火焰喷射器套装
 Effect/Name/UnequipGhostSet=卸下幽灵装备
-Effect/Name/UnequipJavelinGunnerLNSet=卸下标枪手轻小规则套装
-Effect/Name/UnequipJavelinGunnerSet=卸下标枪枪手套装
+Effect/Name/UnequipJavelinGunnerLNSet=卸下爆破手轻小规则套装
+Effect/Name/UnequipJavelinGunnerSet=卸下爆破手套装
 Effect/Name/UnequipMachineGun=卸下机枪
 Effect/Name/UnequipMedicChemicals=卸下医疗化学品
 Effect/Name/UnequipMedicalScanVisor=卸下医疗扫描护目镜
@@ -2280,7 +2280,7 @@ Effect/Name/UnequipRifle=卸下步枪
 Effect/Name/UnequipRifleSet=卸下步枪套装
 Effect/Name/UnequipRiflemanSet=卸下步枪手套装
 Effect/Name/UnequipSDMSet=卸载SDM套装
-Effect/Name/UnequipSFAATSet=卸下 SFAAT 套装
+Effect/Name/Unequip喷火兵Set=卸下 喷火兵 套装
 Effect/Name/UnequipScoutVisor=卸下侦察护目镜
 Effect/Name/UnequipShield=卸下护盾
 Effect/Name/UnequipShotgun=卸下霰弹枪
@@ -2463,7 +2463,7 @@ Param/Value/1070F2C8=<c val="FF0000">BOSS BOSS BOSS</c><n/>击杀最多一级敌
 Param/Value/107564C0=一架岩石雪崩幻影坠毁在你的作战区。在RA来之前拘留船员。
 Param/Value/10917A05=<c val="008000">Outlaw 6：</c>塔利姆以外主要分布在塔利姆以南的高地和东南部的古斯拉尼村。
 Param/Value/11247B24=, 
-Param/Value/1125D1FF=老将
+Param/Value/1125D1FF=老兵
 Param/Value/1125F468=农民阿克玛被杀了。
 Param/Value/115E3EFF=<n/>
 Param/Value/1170D4F4=下一级： <s val="ChatHelp_Terr">
@@ -2499,7 +2499,7 @@ Param/Value/15093126=<s val="ChatHelp_Prot">生物识别ID：</s> <s val="ChatHe
 Param/Value/151563DC= BMDD
 Param/Value/151C643D=按下 <c val="77BBBB">\</c> 打开或关闭 HUD。
 Param/Value/157356F3=<c val="008000">战斗6：</c>我们刚刚失去了一辆车！
-Param/Value/15B5821E=在
+Param/Value/15B5821E=in
 Param/Value/15CED259=<c val="008000">Ravensword：</c>匪徒们，侦察显示皇家海军狙击手正守护东侧进攻路线。搜查东边的山丘和东北的墓地。在战斗连到来之前把他们杀掉。
 Param/Value/15D405EB=<n/>
 Param/Value/1607D3BE=勋章<n/>勋章是通过在游戏中完成特定壮举而授予的。他们的经验奖励让解锁它们非常有用。<n/><n/>想了解更多关于奖章的信息，请访问我们的网站：<c val="008000">undeadassault.net</c>。
@@ -2519,7 +2519,7 @@ Param/Value/183EBBBC= <c val="FF8000">击杀：</c>
 Param/Value/1851C77D=<c val="ADADAD">MIA</c>
 Param/Value/187E16CD=
 Param/Value/18A1D1AA=<c val="00FF00">[RA RSNET]<n/>全局/设施7/项目/时间停止/Command_Group/Abort_Code<n/>下载中...3%</c>
-Param/Value/18A1F20C=<c val="FF0000">血中血流只能用于战斗医护人员。</c>
+Param/Value/18A1F20C=<c val="FF0000">血中血流只能用于战场医护兵。</c>
 Param/Value/18BA42F9=<s val="ArcadeFighterScoreTitle">第二章</s><n/>
 Param/Value/18C7A3CA=<c val="FF8000">现已站立。</c>
 Param/Value/18D2CBC1=阿卜杜勒救了
@@ -2779,7 +2779,7 @@ Param/Value/384924B2=神童
 Param/Value/38570621=<c val="008000">Intercom：</c>你终于出现了！来吧，我帮你开门。
 Param/Value/386536E2=为残疾的布拉德利提供安全保障
 Param/Value/389AB24D=坚韧如铁
-Param/Value/396F0282=<c val="FF8040">战斗医护徽章解锁。</c>
+Param/Value/396F0282=<c val="FF8040">战场医护徽章解锁。</c>
 Param/Value/39A321E6=<c val="008000">Soldier：</c>看起来他已经有一阵子没进来了。
 Param/Value/39A909E0=在普通或更高难度下，在勇气章节中救下所有难民。
 Param/Value/39DE613B=幻影降临
@@ -2797,7 +2797,7 @@ Param/Value/3B904418= 包含的TCP
 Param/Value/3B91B377=伤亡情况
 Param/Value/3BA097ED=生物共振器被防守
 Param/Value/3BD993F6=<c val="FF0000">KIA</c>
-Param/Value/3BE00C43=<c val="008000">Ravensword：</c>工兵已经抵达，增援也随之而来。祝你好运，亡命之徒们！
+Param/Value/3BE00C43=<c val="008000">Ravensword：</c>工程师已经抵达，增援也随之而来。祝你好运，亡命之徒们！
 Param/Value/3BEAFA92=每个账号只能合并一次《亡灵突袭3》的进度。
 Param/Value/3BFF8E08=/
 Param/Value/3C469FFE=选择 
@@ -2815,7 +2815,7 @@ Param/Value/3DD24DAB=
 Param/Value/3DFD6D71=<c val="008000">Outlaw 6：</c>ISR报告有大批一级舰正向我们的作战区推进。我们将在西北高地坚守阵地。
 Param/Value/3E369BCC=所有样本都收集完毕。
 Param/Value/3E7CA443=<c val="008000">Trucker：</c>喂！？有人在外面吗？我的卡车坏了，我需要帮助！
-Param/Value/3E930036=如果你死了没有医护人员，游戏会定期有增援帮你继续战斗。
+Param/Value/3E930036=如果你死了没有医护兵，游戏会定期有增援帮你继续战斗。
 Param/Value/3EBC5142=生命值减少55%，伤害提升30%和0.05毫秒。
 Param/Value/3EBCAA57=KLE取得成功
 Param/Value/3EF04B75=发电机供电
@@ -3031,8 +3031,8 @@ Param/Value/5C2893A7=默认
 Param/Value/5C34B950=<s val="HelpMenuDialogTitle"><c val="0093FF">Epilogue</c></s><n/><n/><s val="HelpMenuDialogTitle"><c val="0083FF">贾山博士已被拘留，但RA及其实验仍然在逃。一场新的战争已经开始：RA可控的“祖鲁人”威胁要统治世界，所有生物都在为自由而战。</c>
 Param/Value/5C91E12D=<c val="008000">Outlaw 6：</c>日志显示，三年前最后一个在作战区活动的排在作战区内随机放置了5个储藏点。它们由一块带红色X的岩石标记。
 Param/Value/5CA26F04=<c val="008000">Soldier：</c>他们不该再来打扰我们了。
-Param/Value/5CA37ABA=<s val="CantinaTrophyText">欢迎来到《亡灵突袭III》！</s> 这份简短指南旨在帮助你顺利适应游戏，缓解学习曲线。要查找其他玩家，请访问频道”<c val="FF8000">UA3</c>".欲了解更多信息，请访问我们的网站 <c val="C19B02">undeadassault.net</c>.<n/><n/><c val="008000">模式对话框：</c> 建议你先投票支持“招募”模式，也许还会选“步枪”修饰，直到你熟悉了。<n/><n/><c val="008000">基本玩法：</c> UA3的目标是完成屏幕左上角显示的任务。 <c val="008000">团队合作至关重要</c>.如果你死了，医护人员可以救活你（让他们活着）。完成任务会根据难度奖励经验值，失败会损失少量经验值。游戏难度会逐渐提升，因此你必须在地图上随机搜索装备和武器宝藏。
-Param/Value/5D1F52CA=战斗工兵阵亡
+Param/Value/5CA37ABA=<s val="CantinaTrophyText">欢迎来到《亡灵突袭III》！</s> 这份简短指南旨在帮助你顺利适应游戏，缓解学习曲线。要查找其他玩家，请访问频道”<c val="FF8000">UA3</c>".欲了解更多信息，请访问我们的网站 <c val="C19B02">undeadassault.net</c>.<n/><n/><c val="008000">模式对话框：</c> 建议你先投票支持“招募”模式，也许还会选“步枪”修饰，直到你熟悉了。<n/><n/><c val="008000">基本玩法：</c> UA3的目标是完成屏幕左上角显示的任务。 <c val="008000">团队合作至关重要</c>.如果你死了，医护兵可以救活你（让他们活着）。完成任务会根据难度奖励经验值，失败会损失少量经验值。游戏难度会逐渐提升，因此你必须在地图上随机搜索装备和武器宝藏。
+Param/Value/5D1F52CA=战场工程师阵亡
 Param/Value/5D2204CA=目标没有解除武装逻辑。请把这报告为一个漏洞。
 Param/Value/5D2BB9B5=<c val="008000">Shadow 6：</c>亡命之徒6，这里是暗影6号。我们正在护送一支高优先级车队通过你们的作战区。我们了解到RA一直在这一领域活动，需要额外的安保。
 Param/Value/5D45E1C8=最后一个存活的玩家获胜。
@@ -3131,7 +3131,7 @@ Param/Value/6880C588=LLDR
 Param/Value/68A1F698=游戏模式几乎影响游戏的方方面面。模式越难，生成的敌人越多，它们越难打，速度也越快。任务会变得更难，但奖励经验值会更多。
 Param/Value/68CE2C01=阿克马农民
 Param/Value/6900DD88=半径： 
-Param/Value/69A7CBAD=第一层
+Param/Value/69A7CBAD=T1
 Param/Value/6A3D3633=<c val="FF0000">Direct Hit</c>
 Param/Value/6A4C9D76=所有哨兵炮已就位。
 Param/Value/6A532911=治疗： 
@@ -3209,7 +3209,7 @@ Param/Value/74D68F4C=车队
 Param/Value/74D77B21=SA
 Param/Value/753F3910=<n/>
 Param/Value/761010A0=RA已联系到幽灵机组。消灭他们。
-Param/Value/761AE3FB=授予在单局中复活12次的医护人员。
+Param/Value/761AE3FB=授予在单局中复活12次的医护兵。
 Param/Value/76354AAF=<c val="008000">Ravensword：</c>RA的进攻已经到来，不过我们有个严重的消息。皇家训练局已经在作战区周围设置了定时停车。如果它们爆炸，除了RA之外，时间几乎会停滞。
 Param/Value/7682DB0D=轻型装甲
 Param/Value/769902FD=<c val="0000FF">未知：</c>这里是暗天空。我们从昨天开始就一直在关注你。你和你的士兵根本没有机会面对即将到来的一切——至少，单打独斗不行。
@@ -3220,7 +3220,7 @@ Param/Value/76FDFD68=<c val="FF8000">禁用序列已终止。</c>
 Param/Value/776C0EA9=/
 Param/Value/77A38FE7=<s val="ChatHelp_Prot">WO：</s><s val="ChatHelp_Terr"> 
 Param/Value/77BB61E3=获救机组人员
-Param/Value/77E6C89F=老将
+Param/Value/77E6C89F=老兵
 Param/Value/7827FD46=<c val="008000">Outlaw 6：</c>我知道他们不会让我们失望。赶紧去那些降落区，拿上补给，伙计们！
 Param/Value/78283FE2=所有高地人都得救了
 Param/Value/7839AC66=<c val="008000">Soldier：</c>哨兵 
@@ -3234,7 +3234,7 @@ Param/Value/794474FD=<c val="ADADAD">MIA</c>
 Param/Value/79658A4D=中校
 Param/Value/796EBB19=你的作战区接收到的敌人活动水平更高。护送市长去塔利姆，确保他的安全。
 Param/Value/7A060096=<c val="008000">Soldier：</c>看来大多数古斯拉尼难民都幸存了。
-Param/Value/7A383CD7=坦克和工兵阵亡
+Param/Value/7A383CD7=坦克和工程师阵亡
 Param/Value/7A811B62=警察的TCP系统正面临被攻占的危险。解除他们，把他们送回城市，让他们保卫主要人口。
 Param/Value/7A96675B=<c val="800080">困难+难度下超过50次大规模击杀
 Param/Value/7AB7C00D=Aspectus是已知最精确的前方观测器。在他把美军能扔来的一切东西都消灭之前，把他消灭！
@@ -3391,7 +3391,7 @@ Param/Value/8DED321E=你们的小队被指派为该作战区提供安全保障�
 Param/Value/8DF1AD29=美食家被毁
 Param/Value/8E195EE2=命中次数：<s val="ChatHelp_Terr">
 Param/Value/8E3B34F0=<c val="008000">渡鸦剑主：</c>乌鸦剑6号想与亡命之徒6号和剑士6号开会。Saber 6 想在会议前亲身体验一下 AO。
-Param/Value/8E446CE1=授予在单局中治疗22次的卓越战斗医护人员。
+Param/Value/8E446CE1=授予在单局中治疗22次的卓越战场医护兵。
 Param/Value/8E470779=<c val="FF8000">
 Param/Value/8E4B45A2= 已经赢了这一轮！
 Param/Value/8E522139=<c val="008000">渡鸦剑 6：</c>亡命之徒6，这里是渡鸦剑6。我们无法确定最后一次传输的来源，但怀疑他们是PMC。后续内容敬请期待。出去。
@@ -3446,7 +3446,7 @@ Param/Value/93DB7DAE=SPC
 Param/Value/9425E518=未进行医疗后送的伤员
 Param/Value/943E4C53=战斗加成
 Param/Value/945EECCB=团队 
-Param/Value/94702691=（骑兵侦察兵）增加伤害、射程，并抑制武器。
+Param/Value/94702691=（游骑兵）增加伤害、射程，并抑制武器。
 Param/Value/9478A3C6=充满活力
 Param/Value/94A89AA7=输入“<c val="008000">-i ##</c>”以设置间隔（秒，0.2-5）。
 Param/Value/94ABFB5B=下载中止代码
@@ -3592,7 +3592,7 @@ Param/Value/A586A2F3=蜂场被毁
 Param/Value/A590EEF3=<c val="008000">RA Operative：</c>这已经不在你掌控之中了。快上那架飞机。
 Param/Value/A5D7E753=回合结束
 Param/Value/A5E5C512=大多数高地人得以存活
-Param/Value/A5F37FCB=<c val="FF0000">钢剑只能用于骑兵侦察兵。</c>
+Param/Value/A5F37FCB=<c val="FF0000">钢剑只能用于游骑兵。</c>
 Param/Value/A64D39F5=<n/>
 Param/Value/A6579463=<c val="FF0000">KIA</c> 
 Param/Value/A658A26F=<n/>本作战区当前感染等级的A级。高强度时可能很危险。
@@ -3613,7 +3613,7 @@ Param/Value/A8EB0449=<c val="FFFF00">
 Param/Value/A8FCF45E=掷弹兵
 Param/Value/A9010E2A=爆炸物伤害提升30%，并增加10个护盾。IFS炸药不算数。
 Param/Value/A9414B50=<n/>
-Param/Value/A98185FA=战斗工兵
+Param/Value/A98185FA=战场工程师
 Param/Value/A9D28518=<c val="008000">Mayor：</c>警察局长说，他很难监控全市，也难以控制喷射器。
 Param/Value/AA2901CC=<c val="008000">Mayor：</c>他们是我的私人安保小组。我雇他们是为了额外的安全。我能帮你什么忙？
 Param/Value/AA2B658E=技能标识符（SI）<n/>SI是赋予你的英雄的小额加成。大多数是通过积累经验获得的，但也有一些是在特定情况下获得的。<n/><n/>每局游戏只能用两个SI。<n/><n/>想了解更多关于SI的信息，请访问我们的网站：<c val="008000">undeadassault.net</c>。
@@ -3705,7 +3705,7 @@ Param/Value/B5DB0E58=默认
 Param/Value/B5FC7AA0=<c val="FF8000">Dr Jashan：</c>我的实验毁了！你会为此付出代价的！
 Param/Value/B614828F=<c val="0000FF">Dark Sky：</c>首先，我们需要你搜查塔利姆所有员工居住过的房屋。他们可能留下了一份人员档案，显示他住在哪里。
 Param/Value/B689FA5C=<c val="008000">Soldier：</c>发生什么事了？我什么都看不见！
-Param/Value/B696D40F=如果你死了，医护人员可以救你。
+Param/Value/B696D40F=如果你死了，医护兵可以救你。
 Param/Value/B69E89EA=：我从没想过会有人来！谢谢！
 Param/Value/B6D07CD2=<c val="FF0000"> -RESPAWN</c>
 Param/Value/B6F208B8=，按 <c val="008000">\</c>，然后点击他们名字旁的 K 按钮。
@@ -3729,7 +3729,7 @@ Param/Value/B93B8C4F=<s val="ChatHelp_Prot">生物识别ID已保存。WO XP：</
 Param/Value/B95D74EC=<c val="008000">Civilian</c>
 Param/Value/B9664EE0=治疗： 
 Param/Value/B988440F=蓝钻贴花解锁。
-Param/Value/B9D3F366=授予在单局中治疗22次的卓越战斗医护人员。
+Param/Value/B9D3F366=授予在单局中治疗22次的卓越战场医护兵。
 Param/Value/B9D65FED=<c val="008000">Mayor：</c>啊，是的！我们快点行动吧！
 Param/Value/B9DC4C1B=<c val="800080">Dr. Jashan：</c>干得不错。把它交给卡尔德姆医生。<n/>看来我们并没有想象中那么落后。 <n/>把这地方脱光，然后上飞机。我们要去马鲁姆设施。
 Param/Value/B9DF94A2=1 条生命——经验获得增加 15%。死亡后没有复活或增援。需要3+名玩家。
@@ -3742,8 +3742,8 @@ Param/Value/BA8BC6E5=<n/>
 Param/Value/BAAB90CF=获救机组人员
 Param/Value/BAC460CF= <c val="FF8000">获胜回合数：</c> 
 Param/Value/BAEEE9DB=<s val="AiurChefCenterSize22Bold">-
-Param/Value/BAF8529A=疫情爆发
-Param/Value/BB1B59E1=（骑兵侦察兵）增加伤害、射程，并抑制武器。
+Param/Value/BAF8529A=大爆发
+Param/Value/BB1B59E1=（游骑兵）增加伤害、射程，并抑制武器。
 Param/Value/BB2CF0CA=<c val="0000FF">Dark Sky：</c>韦斯特利·亚当斯。显然他是塔利姆的市长。典型的RA。
 Param/Value/BB620C9F=<c val="77BBBB">XP： </c>
 Param/Value/BB682FED=/
@@ -3789,7 +3789,7 @@ Param/Value/C093CB5B=搜索KEC
 Param/Value/C0B72C6F=输入“-r ##”以设置色散半径（2-10）。
 Param/Value/C103BDDD=安全着陆区
 Param/Value/C118A058=<n/>
-Param/Value/C17A8581=步枪——经验获得增加25%，但只能选择步枪兵和医疗兵
+Param/Value/C17A8581=步枪-经验获得增加25%，但只能选择步枪兵和医疗兵
 Param/Value/C19F87F2=撑了50分钟
 Param/Value/C1B92E2D=<c val="008000">Outlaw 6：</c> [%1%]
 Param/Value/C1BDCEBA=疯狂模式是给硬核玩家准备的。它提供强劲的敌人属性，以及更多1级和2级的刷新点。经验值奖励很高，但挑战只有对一支准备充分且能力强的队伍来说才值得。
@@ -3839,7 +3839,7 @@ Param/Value/C648BBA8=手提包未及时放置
 Param/Value/C66986F7=下一个《幽灵》。
 Param/Value/C68DD0FC=<c val="008000">Soldier：</c>可怜的阿克玛，她肯定一直被感染，等他回来时肯定会杀了他。
 Param/Value/C69B94F4=
-Param/Value/C6E97EAE=步枪
+Param/Value/C6E97EAE=枪兵连
 Param/Value/C6FB3831=<c val="008000">Soldier：</c>接触！
 Param/Value/C705D451= 
 Param/Value/C711674E=<c val="008000">Soldier：</c>看起来他们是在抓捕疑似平民并在这里杀害他们。
@@ -3869,7 +3869,7 @@ Param/Value/CA103D9D=<c val="FF8000">Satchel充电引信已点燃。</c>
 Param/Value/CA1B6A81=<c val="008000">Officer：</c>所有希望都破灭了！
 Param/Value/CA3A31CD=弹匣<n/>弹匣用于装填。
 Param/Value/CA464DFD=存活回合
-Param/Value/CA5ECC50=<c val="008000">Ravensword：</c>亡命之徒，大量RA火焰喷射器很可能会进入你们的作战区。用信号弹和你手头的各种资源在他们靠近前将其击杀。
+Param/Value/CA5ECC50=<c val="008000">Ravensword：</c>亡命之徒，大量RA喷火兵很可能会进入你们的作战区。用信号弹和你手头的各种资源在他们靠近前将其击杀。
 Param/Value/CA7C73FB=所有难民都获救了
 Param/Value/CA8D2347=<c val="00FF00">停止冲刺。</c>
 Param/Value/CA8E3135=与市长一起主持KLE
@@ -3888,7 +3888,7 @@ Param/Value/CC528258=<c val="008000">Shocker 17：</c> 我已经有视觉接触�
 Param/Value/CC5DA70D=<c val="FF8040">你已经复活了。</c>
 Param/Value/CC6CD4D5=<c val="00FF00">正在下载中...59%</c>
 Param/Value/CC6EF0AF=AO内有3个发电机。出于未知原因，他们开始失去电力。拆除源头并重新供电发电机，否则AO几天内就会断电。<n/><n/><c val="77BBBB">-靠近发电机时，用你的战衣为它供电</c>
-Param/Value/CC71CC51=1 人生
+Param/Value/CC71CC51=1 条命
 Param/Value/CC9A18E9=“宽度 = ”
 Param/Value/CCA84F3E=<c val="008000">Outlaw 6：</c>亡命之徒，快去找幽灵，快走！
 Param/Value/CCA8D036=血入血，血出
@@ -3945,7 +3945,7 @@ Param/Value/D3847EFA=/
 Param/Value/D39A1333= 被投票淘汰 
 Param/Value/D39C7F24=标记已死亡玩家
 Param/Value/D3A32B08=第一回合造成双倍伤害。
-Param/Value/D3B94753=RA已经派战斗步行机进入你的作战区。没有我们自己的火力，他们很难被击败。作战区西侧是一座老旧的机动车库，配备无动力战斗步行机。保护工兵，直到战斗步行机准备好。
+Param/Value/D3B94753=RA已经派战斗步行机进入你的作战区。没有我们自己的火力，他们很难被击败。作战区西侧是一座老旧的机动车库，配备无动力战斗步行机。保护工程师，直到战斗步行机准备好。
 Param/Value/D3D20CDD=<img path="Assets\Textures\btn-upgrade-zerg-meleeattacks-level3.dds" height = "13" width = "13" />
 Param/Value/D3F95F74=<c val="FF0000"> -RESPAWN</c>
 Param/Value/D418E5C0=CPT
@@ -3975,7 +3975,7 @@ Param/Value/D6BFCEE7=显示你小队的统计数据。获胜模式有招募/普�
 Param/Value/D6CA3F39=PMC杀戮： 
 Param/Value/D6D9948C=<c val="008000">Outlaw 6：</c>看起来这些中止代码里其实有办法逆转时间停止！这样我们就能启动RA的时间停止，然后把它们彻底碾碎！
 Param/Value/D6F15936=<c val="008000">Outlaw 6：</c>亡命之徒，快去找幽灵！
-Param/Value/D73A467E=保护工兵
+Param/Value/D73A467E=保护工程师
 Param/Value/D74D67C3=团队 
 Param/Value/D750506E=颁发给在出场250场后表现卓越的战斗老兵。
 Param/Value/D7B60412=虫害等级偏低
@@ -4024,7 +4024,7 @@ Param/Value/DC03593D=市长庄园
 Param/Value/DC1DF080=PVT
 Param/Value/DC33D93D=<c val="008000">Dr Jashan：</c>你好，我的子民们！你一定觉得自己很重要。
 Param/Value/DC3D84FD=Twinkle Toes
-Param/Value/DC6F82E9=授予在单局中复活12次的医护人员。
+Param/Value/DC6F82E9=授予在单局中复活12次的医护兵。
 Param/Value/DCC3AD69=额外奖励：在剩余时间超过 2 分钟时清除了所有 TCP。
 Param/Value/DCC780A5=<s val="ChatHelp_Prot">获得经验值：</s><s val="ChatHelp_Terr">
 Param/Value/DCF9B464=<c val="008000">Ravensword：</c>亡命之徒6号，我们发现两艘Thresher Maws正驶入你们的作战区。摧毁他们。
@@ -4287,7 +4287,7 @@ Param/Value/FDE834A0=<s val="AiurChefCenterSize22Bold">
 Param/Value/FE16B3FF=<c val="FF0000">游戏将在15秒后结束。再试一次，降低难度，和更有经验的玩家，甚至换个玩法。</c>
 Param/Value/FE1DE58D=<c val="008000">Mayor：</c>欢迎来到我的城市。感谢你来这里。我们还有很多工作要做。
 Param/Value/FE202D1E=近距空中支援系统进场
-Param/Value/FE35E9DE=我
+Param/Value/FE35E9DE=me
 Param/Value/FE55FAA9=团队 
 Param/Value/FEA63D37=战斗伙伴SI解锁。
 Param/Value/FEA7D552=<c val="008000">渡鸦剑主：</c>收到，Outlaw 6，预计30秒到达，完机。
@@ -4349,7 +4349,7 @@ RequirementNode/Tooltip/GTE1088855040CountAbilNapalmCompleteOnlyAtUnitTechTreeCh
 RequirementNode/Tooltip/GTE1102934219CountAbilCyborgStealthCompleteOnlyAtUnit3=潜行3
 RequirementNode/Tooltip/GTE119275194CountAbilFirstAidCompleteOnlyAtUnitTechTreeCheat4=急救等级4
 RequirementNode/Tooltip/GTE1300418668CountAbilGhostSkillsCompleteOnlyAtUnitTechTreeCheat4=幽灵技能 4级
-RequirementNode/Tooltip/GTE1310947799CountAbilJavelinSkillsCompleteOnlyAtUnitTechTreeCheat3=标枪技能等级3
+RequirementNode/Tooltip/GTE1310947799CountAbilJavelinSkillsCompleteOnlyAtUnitTechTreeCheat3=爆破技能等级3
 RequirementNode/Tooltip/GTE1397761057CountAbilOrbitalStrikeCompleteOnlyAtUnit3=JFO 3
 RequirementNode/Tooltip/GTE1501146480CountUpgradeEngineeringSkillsCompleteOnly1=工程技能1级
 RequirementNode/Tooltip/GTE1619583487CountAbilLeadershipSkillsCompleteOnlyAtUnitTechTreeCheat1=领导力技能1级
@@ -4390,7 +4390,7 @@ RequirementNode/Tooltip/GTE3293826747CountUpgradeTrainingCompleteOnlyTechTreeChe
 RequirementNode/Tooltip/GTE3343152956CountAbilAugmentationCompleteOnlyAtUnitTechTreeCheat4=增强等级4
 RequirementNode/Tooltip/GTE3447350149CountAbilSecurityCompleteOnlyAtUnit2=安全级别 2
 RequirementNode/Tooltip/GTE3447350149CountUpgradeSecurityCompleteOnly2=安全级别 2
-RequirementNode/Tooltip/GTE3476359170CountAbilJavelinSkillsCompleteOnlyAtUnitTechTreeCheat2=标枪技能2级
+RequirementNode/Tooltip/GTE3476359170CountAbilJavelinSkillsCompleteOnlyAtUnitTechTreeCheat2=爆破技能2级
 RequirementNode/Tooltip/GTE3506875869CountAbilReconnaissanceSkillsCompleteOnlyAtUnitTechTreeCheat2=侦察技能二级
 RequirementNode/Tooltip/GTE3509451132CountAbilRiflemanSkillsCompleteOnlyAtUnitTechTreeCheat1=步枪兵技能等级 1
 RequirementNode/Tooltip/GTE3564591396CountAbilOrbitalStrikeCompleteOnlyAtUnit5=JFO 5
@@ -4407,11 +4407,11 @@ RequirementNode/Tooltip/GTE4002722016CountUpgradeEngineeringSkillsCompleteOnly3=
 RequirementNode/Tooltip/GTE4004373163CountAbilFirstAidCompleteOnlyAtUnitTechTreeCheat2=急救等级2
 RequirementNode/Tooltip/GTE4016420288CountAbilFirstAidCompleteOnlyAtUnitTechTreeCheat3=急救等级3
 RequirementNode/Tooltip/GTE4026750960CountAbilFirstAidCompleteOnlyAtUnitTechTreeCheat1=急救等级1
-RequirementNode/Tooltip/GTE4031064180CountAbilJavelinSkillsCompleteOnlyAtUnitTechTreeCheat1=标枪技能等级1
+RequirementNode/Tooltip/GTE4031064180CountAbilJavelinSkillsCompleteOnlyAtUnitTechTreeCheat1=爆破技能等级1
 RequirementNode/Tooltip/GTE404353804CountUpgradeIDFSupportCompleteOnly5=IDF 支援 5
 RequirementNode/Tooltip/GTE4144293025CountAbilGhostSkillsCompleteOnlyAtUnitTechTreeCheat5=幽灵技能 5级
 RequirementNode/Tooltip/GTE4146920530CountAbilMarksmanSkillsCompleteOnlyAtUnitTechTreeCheat1=神射手技能等级 1
-RequirementNode/Tooltip/GTE4209075357CountAbilJavelinSkillsCompleteOnlyAtUnitTechTreeCheat4=标枪技能等级4
+RequirementNode/Tooltip/GTE4209075357CountAbilJavelinSkillsCompleteOnlyAtUnitTechTreeCheat4=爆破技能等级4
 RequirementNode/Tooltip/GTE4257896482CountAbilCombatEnhancementsCompleteOnlyAtUnit1=战斗增强等级1
 RequirementNode/Tooltip/GTE473313262CountAbilSecurityCompleteOnlyAtUnit4=安全级别 4
 RequirementNode/Tooltip/GTE473313262CountUpgradeSecurityCompleteOnly4=安全级别 4
@@ -4454,7 +4454,7 @@ Unit/LifeArmorName/ZergGroundArmor=甲壳
 Unit/LifeArmorName/ZergLacertiArmor=虫族甲壳
 Unit/Name/40mmGrenade=40毫米手榴弹
 Unit/Name/40mmGrenadeItem=40毫米手榴弹
-Unit/Name/68WCombatMedic=68W 战斗医护兵
+Unit/Name/68WCombatMedic=68W 战场医护兵
 Unit/Name/74DFlamethrower=74D火焰喷射器
 Unit/Name/AH25Hunter=AH-25猎人
 Unit/Name/APRounds=AP回合
@@ -4466,7 +4466,7 @@ Unit/Name/Arachnathid=阿拉克纳提德
 Unit/Name/ArachnidMother=蛛形纲之母
 Unit/Name/Ares=阿瑞斯
 Unit/Name/Aspectus=Aspectus
-Unit/Name/AutomaticRifleman=自动步枪手
+Unit/Name/AutomaticRifleman=机枪兵
 Unit/Name/BDS=BDS
 Unit/Name/BMDD=BMDD
 Unit/Name/Barricade=路障
@@ -4480,16 +4480,16 @@ Unit/Name/Bruchus=布鲁库斯
 Unit/Name/Cacumen=Cacumen
 Unit/Name/CasterDummy=施法假人
 Unit/Name/Casualty=伤亡
-Unit/Name/CavalryScout=骑兵侦察兵
+Unit/Name/CavalryScout=游骑兵
 Unit/Name/Charger=充电器
 Unit/Name/Claymore=克莱莫尔
 Unit/Name/Claymore2=克莱莫尔
 Unit/Name/ClusterRocket=集群火箭
 Unit/Name/ColonistShip=幻影
 Unit/Name/ColonistTransport=M-ATV
-Unit/Name/CombatEngineer=战斗工兵
-Unit/Name/CombatEngineerMini=战斗工兵
-Unit/Name/CombatMedic=战斗医护人员
+Unit/Name/CombatEngineer=战场工程师
+Unit/Name/CombatEngineerMini=战场工程师
+Unit/Name/CombatMedic=战场医护兵
 Unit/Name/CombatWalker=战斗步行机
 Unit/Name/Commander=指挥官
 Unit/Name/Commando=突击队
@@ -4547,28 +4547,28 @@ Unit/Name/ISBot=IS 机器人
 Unit/Name/ISS7=ISS-7
 Unit/Name/Ignis=伊格尼斯
 Unit/Name/Immussilus=Immussilus
-Unit/Name/InfantryAutoRifle=步兵步枪兵
-Unit/Name/InfantryAutomaticRifleman=步兵自动步枪手
-Unit/Name/InfantryRifleman=步兵步枪兵
+Unit/Name/InfantryAutoRifle=步枪兵
+Unit/Name/InfantryAutomaticRifleman=机枪兵
+Unit/Name/InfantryRifleman=步枪兵
 Unit/Name/InfantrySDM=步兵SDM
 Unit/Name/InfestedCivilian=变种人
 Unit/Name/InfestedSilo=受感染的筒仓
 Unit/Name/IonCannon=离子炮
-Unit/Name/JavelinGunner=标枪手
-Unit/Name/JavelinGunner2=标枪手
+Unit/Name/JavelinGunner=爆破手
+Unit/Name/JavelinGunner2=爆破手
 Unit/Name/KEC=KEC
 Unit/Name/KevlarBodyArmor=凯夫拉防弹衣
 Unit/Name/KineticIntegrator=动力学积分器
 Unit/Name/Krill=磷虾
 Unit/Name/LLDR=LLDR
 Unit/Name/LMTV=LMTV
-Unit/Name/LNAutoRifle=步兵步枪兵
-Unit/Name/LNAutomaticRifleman=自动步枪手
-Unit/Name/LNCombatEngineer=战斗工兵
-Unit/Name/LNJavelinGunner=标枪手
+Unit/Name/LNAutoRifle=步枪兵
+Unit/Name/LNAutomaticRifleman=机枪兵
+Unit/Name/LNCombatEngineer=战场工程师
+Unit/Name/LNJavelinGunner=爆破手
 Unit/Name/LNParent=LN Parent
 Unit/Name/LNRifleman=步枪手
-Unit/Name/LNSquadDesignatedMarksman=小队指定射手
+Unit/Name/LNSquadDesignatedMarksman=神射手
 Unit/Name/Lacerti=拉塞尔蒂
 Unit/Name/Leaper=Leaper
 Unit/Name/Licker=舔舐者
@@ -4618,7 +4618,7 @@ Unit/Name/Risen=Risen
 Unit/Name/SAMMissile=地对空导弹
 Unit/Name/SAMSite=SAM站点
 Unit/Name/SAMSitePacked=SAM站点已打包
-Unit/Name/SFAAT=SFAAT
+Unit/Name/SFAAT=安保队长
 Unit/Name/SOFAR=SOF-AR
 Unit/Name/SPCS=SPCS
 Unit/Name/Sanies=Sanies
@@ -4633,7 +4633,7 @@ Unit/Name/SmokeGrenade=烟雾弹
 Unit/Name/SmokeGrenadeItem=烟雾弹
 Unit/Name/Sniper=狙击手
 Unit/Name/Spitter=喷吐器
-Unit/Name/SquadDesignatedMarksman=小队指定射手
+Unit/Name/SquadDesignatedMarksman=神射手
 Unit/Name/SquadLeader=班长
 Unit/Name/StalkerZombie=跟踪者
 Unit/Name/StynerBR2=Styner BR-2
@@ -4784,7 +4784,7 @@ Weapon/Name/SAMMissile=地对空导弹
 Weapon/Name/ShockerTurret=震动炮塔
 Weapon/Name/Shotgun=霰弹枪
 Weapon/Name/ShotgunCE=霰弹枪
-Weapon/Name/ShotgunSFAAT=霰弹枪
+Weapon/Name/Shotgun喷火兵=霰弹枪
 Weapon/Name/ShredderClaws=碎纸机之爪
 Weapon/Name/SniperRifle=狙击步枪
 Weapon/Name/SpitterSpit=Spitter Spit
